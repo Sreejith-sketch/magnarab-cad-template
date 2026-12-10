@@ -1,6 +1,6 @@
 # MAGNARAB CAD template kit
 
-Standard A1 and A3 drawing sheets for MAGNARAB Equipment Trading L.L.C. (Laundry Projects).
+Standard A1 and A3 drawing sheets for MAGNARAB Equipment Trading L.L.C. Title block design approved 10 Dec 2026 (teal top line, official logo, title cell, details grid with status badge, sign-off lines); regenerate it with `template/build_titleblock.py`.
 Used by the `magnarab-cad-drawings` Claude skill. It holds only the blank template and the drawing script, never client drawings.
 
 ## Contents
@@ -10,7 +10,7 @@ Used by the `magnarab-cad-drawings` Claude skill. It holds only the blank templa
 - `template/MAGNARAB_A3_Full_Width_Title_Block.dxf`: A3 sheet (420 × 297 mm, 10 mm border), the same title block scaled to 400 × 27.1 mm.
 - `template/MAGNARAB_Title_Block_A3_Insert.dxf`: the A3 title block alone (block `MAGNARAB_LAUNDRY_PROJECTS_TITLEBLOCK_A3`) for AutoCAD A3 layouts.
 - `SKILL.md`: the master Claude skill text.
-- `template/*.pdf / *.png`: print reference and previews (light title block, 6 Nov 2026). The old dark-panel files, including the SVG preview, are in `archive - dark title block (pre 6 Nov 2026)`.
+- `template/*.pdf / *.png`: print reference and previews (title block of 10 Dec 2026). The old dark-panel files, including the SVG preview, are in `archive - dark title block (pre 6 Nov 2026)`.
 - `scripts/magnarab_cad.py`: makes sheets (`new`, `frame`, `render`) as DXF, A1 PDF and PNG.
 
 ## Title block attributes

@@ -9,7 +9,7 @@ AC1027
   9
 $ACADMAINTVER
  70
-   125
+105
   9
 $DWGCODEPAGE
   3
@@ -21,7 +21,7 @@ ezdxf
   9
 $REQUIREDVERSIONS
 160
-                 0
+0
   9
 $INSBASE
  10
@@ -33,19 +33,19 @@ $INSBASE
   9
 $EXTMIN
  10
-14.85999999999999
+1e+20
  20
-14.85999999999999
+1e+20
  30
-0.0
+1e+20
   9
 $EXTMAX
  10
-826.1400000000001
+-1e+20
  20
-579.14
+-1e+20
  30
-0.0
+-1e+20
   9
 $LIMMIN
  10
@@ -61,23 +61,23 @@ $LIMMAX
   9
 $ORTHOMODE
  70
-     0
+0
   9
 $REGENMODE
  70
-     1
+1
   9
 $FILLMODE
  70
-     1
+1
   9
 $QTEXTMODE
  70
-     0
+0
   9
 $MIRRTEXT
  70
-     1
+1
   9
 $LTSCALE
  40
@@ -85,7 +85,7 @@ $LTSCALE
   9
 $ATTMODE
  70
-     1
+1
   9
 $TEXTSIZE
  40
@@ -109,7 +109,7 @@ ByLayer
   9
 $CECOLOR
  62
-   256
+256
   9
 $CELTSCALE
  40
@@ -117,7 +117,7 @@ $CELTSCALE
   9
 $DISPSILH
  70
-     0
+0
   9
 $DIMSCALE
  40
@@ -169,35 +169,35 @@ $DIMTSZ
   9
 $DIMTOL
  70
-     0
+0
   9
 $DIMLIM
  70
-     0
+0
   9
 $DIMTIH
  70
-     0
+0
   9
 $DIMTOH
  70
-     0
+0
   9
 $DIMSE1
  70
-     0
+0
   9
 $DIMSE2
  70
-     0
+0
   9
 $DIMTAD
  70
-     1
+1
   9
 $DIMZIN
  70
-    12
+12
   9
 $DIMBLK
   1
@@ -205,11 +205,11 @@ ARCHTICK
   9
 $DIMASO
  70
-     1
+1
   9
 $DIMSHO
  70
-     1
+1
   9
 $DIMPOST
   1
@@ -221,11 +221,11 @@ $DIMAPOST
   9
 $DIMALT
  70
-     0
+0
   9
 $DIMALTD
  70
-     3
+3
   9
 $DIMALTF
  40
@@ -237,7 +237,7 @@ $DIMLFAC
   9
 $DIMTOFL
  70
-     1
+1
   9
 $DIMTVP
  40
@@ -245,15 +245,15 @@ $DIMTVP
   9
 $DIMTIX
  70
-     0
+0
   9
 $DIMSOXD
  70
-     0
+0
   9
 $DIMSAH
  70
-     0
+0
   9
 $DIMBLK1
   1
@@ -269,15 +269,15 @@ EZDXF
   9
 $DIMCLRD
  70
-     0
+0
   9
 $DIMCLRE
  70
-     0
+0
   9
 $DIMCLRT
  70
-     0
+0
   9
 $DIMTFAC
  40
@@ -289,51 +289,51 @@ $DIMGAP
   9
 $DIMJUST
  70
-     0
+0
   9
 $DIMSD1
  70
-     0
+0
   9
 $DIMSD2
  70
-     0
+0
   9
 $DIMTOLJ
  70
-     0
+0
   9
 $DIMTZIN
  70
-     8
+8
   9
 $DIMALTZ
  70
-     0
+0
   9
 $DIMALTTZ
  70
-     0
+0
   9
 $DIMUPT
  70
-     1
+1
   9
 $DIMDEC
  70
-     2
+2
   9
 $DIMTDEC
  70
-     2
+2
   9
 $DIMALTU
  70
-     2
+2
   9
 $DIMALTTD
  70
-     3
+3
   9
 $DIMTXSTY
   7
@@ -341,11 +341,11 @@ OpenSansCondensed-Light
   9
 $DIMAUNIT
  70
-     0
+0
   9
 $DIMADEC
  70
-     2
+2
   9
 $DIMALTRND
  40
@@ -353,19 +353,19 @@ $DIMALTRND
   9
 $DIMAZIN
  70
-     3
+3
   9
 $DIMDSEP
  70
-    46
+46
   9
 $DIMATFIT
  70
-     3
+3
   9
 $DIMFRAC
  70
-     0
+0
   9
 $DIMLDRBLK
   1
@@ -373,19 +373,19 @@ $DIMLDRBLK
   9
 $DIMLUNIT
  70
-     2
+2
   9
 $DIMLWD
  70
-    -2
+-2
   9
 $DIMLWE
  70
-    -2
+-2
   9
 $DIMTMOVE
  70
-     2
+2
   9
 $DIMFXL
  40
@@ -393,7 +393,7 @@ $DIMFXL
   9
 $DIMFXLON
  70
-     0
+0
   9
 $DIMJOGANG
  40
@@ -401,15 +401,15 @@ $DIMJOGANG
   9
 $DIMTFILL
  70
-     0
+0
   9
 $DIMTFILLCLR
  70
-     0
+0
   9
 $DIMARCSYM
  70
-     0
+0
   9
 $DIMLTYPE
   6
@@ -425,15 +425,15 @@ $DIMLTEX2
   9
 $DIMTXTDIRECTION
  70
-     0
+0
   9
 $LUNITS
  70
-     2
+2
   9
 $LUPREC
  70
-     4
+4
   9
 $SKETCHINC
  40
@@ -445,11 +445,11 @@ $FILLETRAD
   9
 $AUNITS
  70
-     0
+0
   9
 $AUPREC
  70
-     2
+2
   9
 $MENU
   1
@@ -469,7 +469,7 @@ $THICKNESS
   9
 $LIMCHECK
  70
-     0
+0
   9
 $CHAMFERA
  40
@@ -489,11 +489,11 @@ $CHAMFERD
   9
 $SKPOLY
  70
-     0
+0
   9
 $TDCREATE
  40
-2458532.320659722
+2461385.729421296
   9
 $TDUCREATE
  40
@@ -501,23 +501,23 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2458532.321087963
+2461385.729421296
   9
 $TDUUPDATE
  40
-2458532.154431100
+2458532.1544311
   9
 $TDINDWG
  40
-0.0000115741
+1.15741e-05
   9
 $TDUSRTIMER
  40
-0.0000115741
+1.15741e-05
   9
 $USRTIMER
  70
-     1
+1
   9
 $ANGBASE
  50
@@ -525,11 +525,11 @@ $ANGBASE
   9
 $ANGDIR
  70
-     0
+0
   9
 $PDMODE
  70
-     0
+0
   9
 $PDSIZE
  40
@@ -541,39 +541,39 @@ $PLINEWID
   9
 $SPLFRAME
  70
-     0
+0
   9
 $SPLINETYPE
  70
-     6
+6
   9
 $SPLINESEGS
  70
-     8
+8
   9
 $HANDSEED
   5
-162
+1AA
   9
 $SURFTAB1
  70
-     6
+6
   9
 $SURFTAB2
  70
-     6
+6
   9
 $SURFTYPE
  70
-     6
+6
   9
 $SURFU
  70
-     6
+6
   9
 $SURFV
  70
-     6
+6
   9
 $UCSBASE
   2
@@ -613,7 +613,7 @@ $UCSORTHOREF
   9
 $UCSORTHOVIEW
  70
-     0
+0
   9
 $UCSORGTOP
  10
@@ -701,7 +701,7 @@ $PUCSORTHOREF
   9
 $PUCSORTHOVIEW
  70
-     0
+0
   9
 $PUCSORGTOP
  10
@@ -753,23 +753,23 @@ $PUCSORGBACK
   9
 $USERI1
  70
-     0
+0
   9
 $USERI2
  70
-     0
+0
   9
 $USERI3
  70
-     0
+0
   9
 $USERI4
  70
-     0
+0
   9
 $USERI5
  70
-     0
+0
   9
 $USERR1
  40
@@ -793,23 +793,23 @@ $USERR5
   9
 $WORLDVIEW
  70
-     1
+1
   9
 $SHADEDGE
  70
-     3
+3
   9
 $SHADEDIF
  70
-    70
+70
   9
 $TILEMODE
  70
-     1
+1
   9
 $MAXACTVP
  70
-    64
+64
   9
 $PINSBASE
  10
@@ -821,23 +821,23 @@ $PINSBASE
   9
 $PLIMCHECK
  70
-     0
+0
   9
 $PEXTMIN
  10
-1.000000000000000E+20
+1e+20
  20
-1.000000000000000E+20
+1e+20
  30
-1.000000000000000E+20
+1e+20
   9
 $PEXTMAX
  10
--1.000000000000000E+20
+-1e+20
  20
--1.000000000000000E+20
+-1e+20
  30
--1.000000000000000E+20
+-1e+20
   9
 $PLIMMIN
  10
@@ -853,23 +853,23 @@ $PLIMMAX
   9
 $UNITMODE
  70
-     0
+0
   9
 $VISRETAIN
  70
-     1
+1
   9
 $PLINEGEN
  70
-     0
+0
   9
 $PSLTSCALE
  70
-     1
+1
   9
 $TREEDEPTH
  70
-  3020
+3020
   9
 $CMLSTYLE
   2
@@ -877,7 +877,7 @@ Standard
   9
 $CMLJUST
  70
-     0
+0
   9
 $CMLSCALE
  40
@@ -885,31 +885,31 @@ $CMLSCALE
   9
 $PROXYGRAPHICS
  70
-     1
+1
   9
 $MEASUREMENT
  70
-     1
+1
   9
 $CELWEIGHT
 370
-    -1
+-1
   9
 $ENDCAPS
 280
-     0
+0
   9
 $JOINSTYLE
 280
-     0
+0
   9
 $LWDISPLAY
 290
-     0
+0
   9
 $INSUNITS
  70
-     4
+4
   9
 $HYPERLINKBASE
   1
@@ -921,15 +921,15 @@ $STYLESHEET
   9
 $XEDIT
 290
-     1
+1
   9
 $CEPSNTYPE
 380
-     0
+0
   9
 $PSTYLEMODE
 290
-     1
+1
   9
 $FINGERPRINTGUID
   2
@@ -937,11 +937,11 @@ $FINGERPRINTGUID
   9
 $VERSIONGUID
   2
-{BC8B7204-7DAC-48AB-9CEF-A8D1C1821822}
+{5745EFF4-5BB4-4A60-BB3B-458E93BBB627}
   9
 $EXTNAMES
 290
-     1
+1
   9
 $PSVPSCALE
  40
@@ -949,47 +949,47 @@ $PSVPSCALE
   9
 $OLESTARTUP
 290
-     0
+0
   9
 $SORTENTS
 280
-   127
+127
   9
 $INDEXCTL
 280
-     0
+0
   9
 $HIDETEXT
 280
-     1
+1
   9
 $XCLIPFRAME
 280
-     1
+1
   9
 $HALOGAP
 280
-     0
+0
   9
 $OBSCOLOR
  70
-   257
+257
   9
 $OBSLTYPE
 280
-     0
+0
   9
 $INTERSECTIONDISPLAY
 280
-     0
+0
   9
 $INTERSECTIONCOLOR
  70
-   257
+257
   9
 $DIMASSOC
 280
-     2
+2
   9
 $PROJECTNAME
   1
@@ -997,7 +997,7 @@ $PROJECTNAME
   9
 $CAMERADISPLAY
 290
-     0
+0
   9
 $LENSLENGTH
  40
@@ -1045,11 +1045,11 @@ $LOFTMAG2
   9
 $LOFTPARAM
  70
-     7
+7
   9
 $LOFTNORMALS
 280
-     1
+1
   9
 $LATITUDE
  40
@@ -1065,15 +1065,15 @@ $NORTHDIRECTION
   9
 $TIMEZONE
  70
- -8000
+-8000
   9
 $LIGHTGLYPHDISPLAY
 280
-     1
+1
   9
 $TILEMODELIGHTSYNCH
 280
-     1
+1
   9
 $CMATERIAL
 347
@@ -1081,27 +1081,27 @@ $CMATERIAL
   9
 $SOLIDHIST
 280
-     0
+0
   9
 $SHOWHIST
 280
-     1
+1
   9
 $DWFFRAME
 280
-     2
+2
   9
 $DGNFRAME
 280
-     2
+2
   9
 $REALWORLDSCALE
 290
-     1
+1
   9
 $INTERFERECOLOR
  62
-   256
+256
   9
 $INTERFEREOBJVS
 345
@@ -1113,7 +1113,7 @@ $INTERFEREVPVS
   9
 $CSHADOW
 280
-     0
+0
   9
 $SHADOWPLANELOCATION
  40
@@ -1133,13 +1133,13 @@ AcDbDictionaryWithDefault
   3
 ObjectDBX Classes
  90
-        0
+0
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1149,13 +1149,13 @@ AcDbSun
   3
 SCENEOE
  90
-     1153
+1153
  91
-        0
+0
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1165,13 +1165,13 @@ AcDbVisualStyle
   3
 ObjectDBX Classes
  90
-     4095
+4095
  91
-       25
+25
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1181,13 +1181,13 @@ AcDbMaterial
   3
 ObjectDBX Classes
  90
-     1153
+1153
  91
-        3
+3
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1197,13 +1197,13 @@ AcDbScale
   3
 ObjectDBX Classes
  90
-     1153
+1153
  91
-       17
+17
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1213,13 +1213,13 @@ AcDbTableStyle
   3
 ObjectDBX Classes
  90
-     4095
+4095
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1229,13 +1229,13 @@ AcDbMLeaderStyle
   3
 ACDB_MLEADERSTYLE_CLASS
  90
-     4095
+4095
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1245,13 +1245,13 @@ AcDbDictionaryVar
   3
 ObjectDBX Classes
  90
-        0
+0
  91
-        7
+7
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1261,13 +1261,13 @@ AcDbCellStyleMap
   3
 ObjectDBX Classes
  90
-     1152
+1152
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1277,13 +1277,13 @@ AcDbMentalRayRenderSettings
   3
 SCENEOE
  90
-     1024
+1024
  91
-        0
+0
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1293,13 +1293,13 @@ AcDbDetailViewStyle
   3
 ObjectDBX Classes
  90
-     1025
+1025
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1309,13 +1309,13 @@ AcDbSectionViewStyle
   3
 ObjectDBX Classes
  90
-     1025
+1025
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1325,13 +1325,13 @@ AcDbRasterVariables
   3
 ISM
  90
-        0
+0
  91
-        0
+0
 280
-     0
+0
 281
-     0
+0
   0
 CLASS
   1
@@ -1341,13 +1341,45 @@ AcDbSortentsTable
   3
 ObjectDBX Classes
  90
-        0
+0
  91
-        1
+1
 280
-     0
+0
 281
-     0
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
   0
 ENDSEC
   0
@@ -1365,13 +1397,7 @@ VPORT
 100
 AcDbSymbolTable
  70
-     1
-1001
-ACAD
-1000
-DbSaveVer
-1071
-      377
+1
   0
 VPORT
   5
@@ -1385,7 +1411,7 @@ AcDbViewportTableRecord
   2
 *Active
  70
-     0
+0
  10
 0.0
  20
@@ -1437,25 +1463,25 @@ AcDbViewportTableRecord
  51
 0.0
  71
-     0
+0
  72
-  1000
+1000
  73
-     1
+1
  74
-     3
+3
  75
-     0
+0
  76
-     0
+0
  77
-     0
+0
  78
-     0
+0
 281
-     0
+0
  65
-     1
+1
 110
 0.0
 120
@@ -1475,31 +1501,31 @@ AcDbViewportTableRecord
 132
 0.0
  79
-     0
+0
 146
 0.0
+ 60
+3
+ 61
+5
 348
 5A
- 60
-     3
- 61
-     5
 292
-     1
+1
 282
-     1
+1
 141
 0.0
 142
 0.0
  63
-   250
+250
 421
-  3355443
+3355443
 1001
 ACAD_NAV_VCDISPLAY
 1070
-     3
+3
   0
 ENDTAB
   0
@@ -1513,7 +1539,7 @@ LTYPE
 100
 AcDbSymbolTable
  70
-    19
+21
   0
 LTYPE
   5
@@ -1527,13 +1553,13 @@ AcDbLinetypeTableRecord
   2
 ByBlock
  70
-     0
+0
   3
 
  72
-    65
+65
  73
-     0
+0
  40
 0.0
   0
@@ -1549,13 +1575,13 @@ AcDbLinetypeTableRecord
   2
 ByLayer
  70
-     0
+0
   3
 
  72
-    65
+65
  73
-     0
+0
  40
 0.0
   0
@@ -1571,13 +1597,13 @@ AcDbLinetypeTableRecord
   2
 Continuous
  70
-     0
+0
   3
 
  72
-    65
+65
  73
-     0
+0
  40
 0.0
   0
@@ -1593,31 +1619,31 @@ AcDbLinetypeTableRecord
   2
 CENTER
  70
-     0
+0
   3
 Center ____ _ ____ _ ____ _ ____ _ ____ _ ____
  72
-    65
+65
  73
-     4
+4
  40
 5.08
  49
 3.174999999999999
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
  49
 0.635
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
   0
 LTYPE
   5
@@ -1631,31 +1657,31 @@ AcDbLinetypeTableRecord
   2
 CENTERX2
  70
-     0
+0
   3
 Center (2x) ________  __  ________  __  ________
  72
-    65
+65
  73
-     4
+4
  40
 8.89
  49
 6.349999999999999
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
  49
 1.27
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
   0
 LTYPE
   5
@@ -1669,31 +1695,31 @@ AcDbLinetypeTableRecord
   2
 CENTER2
  70
-     0
+0
   3
 Center (.5x) ____ _ ____ _ ____ _ ____ _ ____
  72
-    65
+65
  73
-     4
+4
  40
 2.54
  49
 1.586999999999999
  74
-     0
+0
  49
 -0.318
  74
-     0
+0
  49
 0.318
  74
-     0
+0
  49
 -0.318
  74
-     0
+0
   0
 LTYPE
   5
@@ -1707,23 +1733,23 @@ AcDbLinetypeTableRecord
   2
 DASHED
  70
-     0
+0
   3
 Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _
  72
-    65
+65
  73
-     2
+2
  40
 1.524
  49
 1.27
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
   0
 LTYPE
   5
@@ -1737,23 +1763,23 @@ AcDbLinetypeTableRecord
   2
 DASHEDX2
  70
-     0
+0
   3
 Dashed (2x) ____  ____  ____  ____  ____  ____
  72
-    65
+65
  73
-     2
+2
  40
 3.048
  49
 2.54
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
   0
 LTYPE
   5
@@ -1767,23 +1793,23 @@ AcDbLinetypeTableRecord
   2
 DASHED2
  70
-     0
+0
   3
 Dashed (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _
  72
-    65
+65
  73
-     2
+2
  40
 0.762
  49
 0.635
  74
-     0
+0
  49
 -0.127
  74
-     0
+0
   0
 LTYPE
   5
@@ -1797,39 +1823,39 @@ AcDbLinetypeTableRecord
   2
 PHANTOM
  70
-     0
+0
   3
 Phantom ______  __  __  ______  __  __  ______
  72
-    65
+65
  73
-     6
+6
  40
 6.349999999999999
  49
 3.174999999999999
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
  49
 0.635
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
  49
 0.635
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
   0
 LTYPE
   5
@@ -1843,39 +1869,39 @@ AcDbLinetypeTableRecord
   2
 PHANTOMX2
  70
-     0
+0
   3
 Phantom (2x)____________    ____    ____    ____________
  72
-    65
+65
  73
-     6
+6
  40
 10.795
  49
 6.349999999999999
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
  49
 1.27
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
  49
 1.27
  74
-     0
+0
  49
 -0.635
  74
-     0
+0
   0
 LTYPE
   5
@@ -1889,39 +1915,39 @@ AcDbLinetypeTableRecord
   2
 PHANTOM2
  70
-     0
+0
   3
 Phantom (.5x) ___ _ _ ___ _ _ ___ _ _ ___ _ _ ___
  72
-    65
+65
  73
-     6
+6
  40
 3.174999999999999
  49
 1.586999999999999
  74
-     0
+0
  49
 -0.318
  74
-     0
+0
  49
 0.318
  74
-     0
+0
  49
 -0.318
  74
-     0
+0
  49
 0.318
  74
-     0
+0
  49
 -0.318
  74
-     0
+0
   0
 LTYPE
   5
@@ -1935,31 +1961,31 @@ AcDbLinetypeTableRecord
   2
 DASHDOT
  70
-     0
+0
   3
 Dash dot __ . __ . __ . __ . __ . __ . __ . __
  72
-    65
+65
  73
-     4
+4
  40
 3.556
  49
 2.54
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
   0
 LTYPE
   5
@@ -1973,31 +1999,31 @@ AcDbLinetypeTableRecord
   2
 DASHDOTX2
  70
-     0
+0
   3
 Dash dot (2x) ____  .  ____  .  ____  .  ____
  72
-    65
+65
  73
-     4
+4
  40
 6.096
  49
 5.08
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
   0
 LTYPE
   5
@@ -2011,31 +2037,31 @@ AcDbLinetypeTableRecord
   2
 DASHDOT2
  70
-     0
+0
   3
 Dash dot (.5x) _ . _ . _ . _ . _ . _ . _ . _
  72
-    65
+65
  73
-     4
+4
  40
 1.778
  49
 1.27
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
   0
 LTYPE
   5
@@ -2049,23 +2075,23 @@ AcDbLinetypeTableRecord
   2
 DOT
  70
-     0
+0
   3
 Dot .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
  72
-    65
+65
  73
-     2
+2
  40
 0.508
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
   0
 LTYPE
   5
@@ -2079,23 +2105,23 @@ AcDbLinetypeTableRecord
   2
 DOTX2
  70
-     0
+0
   3
 Dot (2x) .    .    .    .    .    .    .    . 
  72
-    65
+65
  73
-     2
+2
  40
 1.016
  49
 0.0
  74
-     0
+0
  49
 -1.016
  74
-     0
+0
   0
 LTYPE
   5
@@ -2109,23 +2135,23 @@ AcDbLinetypeTableRecord
   2
 DOT2
  70
-     0
+0
   3
 Dot (.5) . . . . . . . . . . . . . . . . . . . 
  72
-    65
+65
  73
-     2
+2
  40
 0.254
  49
 0.0
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
   0
 LTYPE
   5
@@ -2139,39 +2165,39 @@ AcDbLinetypeTableRecord
   2
 DIVIDE
  70
-     0
+0
   3
 Divide __ . . __ . . __ . . __ . . __ . . __
  72
-    65
+65
  73
-     6
+6
  40
 4.064
  49
 2.54
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
   0
 LTYPE
   5
@@ -2185,39 +2211,39 @@ AcDbLinetypeTableRecord
   2
 DIVIDEX2
  70
-     0
+0
   3
 Divide (2x) ____  . .  ____  . .  ____  . .  ____
  72
-    65
+65
  73
-     6
+6
  40
 6.604
  49
 5.08
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.508
  74
-     0
+0
   0
 LTYPE
   5
@@ -2231,39 +2257,39 @@ AcDbLinetypeTableRecord
   2
 DIVIDE2
  70
-     0
+0
   3
 Divide(.5x) _ . _ . _ . _ . _ . _ . _ . _
  72
-    65
+65
  73
-     6
+6
  40
 2.032
  49
 1.27
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
  49
 0.0
  74
-     0
+0
  49
 -0.254
  74
-     0
+0
   0
 ENDTAB
   0
@@ -2277,7 +2303,7 @@ LAYER
 100
 AcDbSymbolTable
  70
-    11
+14
   0
 LAYER
   5
@@ -2291,13 +2317,13 @@ AcDbLayerTableRecord
   2
 0
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2317,15 +2343,15 @@ AcDbLayerTableRecord
   2
 Defpoints
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 290
-     0
+0
 370
-    -3
+-3
 390
 13
 347
@@ -2345,13 +2371,13 @@ AcDbLayerTableRecord
   2
 TB_BORDER
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2371,13 +2397,13 @@ AcDbLayerTableRecord
   2
 TB_RULES
  70
-     0
+0
  62
-     8
+8
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2397,13 +2423,13 @@ AcDbLayerTableRecord
   2
 TB_TEXT
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2423,13 +2449,13 @@ AcDbLayerTableRecord
   2
 TB_ACCENT
  70
-     0
+0
  62
-     3
+3
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2449,13 +2475,13 @@ AcDbLayerTableRecord
   2
 TB_BACKGROUND
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2475,13 +2501,13 @@ AcDbLayerTableRecord
   2
 TB_LOGO_SILVER
  70
-     0
+0
  62
-     9
+9
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2501,13 +2527,13 @@ AcDbLayerTableRecord
   2
 TB_LOGO_GREEN
  70
-     0
+0
  62
-     3
+3
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2527,13 +2553,13 @@ AcDbLayerTableRecord
   2
 TB_VALUES
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
@@ -2553,19 +2579,91 @@ AcDbLayerTableRecord
   2
 SHEET_BORDER
  70
-     0
+0
  62
-     7
+7
   6
 Continuous
 370
-    -3
+-3
 390
 13
 347
 21
 348
 0
+  0
+LAYER
+  5
+163
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB_LOGO
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+16C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB_FRAME
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+16D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB_BADGE
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
   0
 ENDTAB
   0
@@ -2579,7 +2677,7 @@ STYLE
 100
 AcDbSymbolTable
  70
-    27
+29
   0
 STYLE
   5
@@ -2593,7 +2691,7 @@ AcDbTextStyleTableRecord
   2
 Standard
  70
-     0
+0
  40
 0.0
  41
@@ -2601,7 +2699,7 @@ Standard
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2621,7 +2719,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-Light
  70
-     0
+0
  40
 0.0
  41
@@ -2629,7 +2727,7 @@ OpenSans-Light
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2649,7 +2747,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-Light-Italic
  70
-     0
+0
  40
 0.0
  41
@@ -2657,7 +2755,7 @@ OpenSans-Light-Italic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2677,7 +2775,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans
  70
-     0
+0
  40
 0.0
  41
@@ -2685,7 +2783,7 @@ OpenSans
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2705,7 +2803,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-Italic
  70
-     0
+0
  40
 0.0
  41
@@ -2713,7 +2811,7 @@ OpenSans-Italic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2733,7 +2831,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-SemiBold
  70
-     0
+0
  40
 0.0
  41
@@ -2741,7 +2839,7 @@ OpenSans-SemiBold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2761,7 +2859,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-SemiBoldItalic
  70
-     0
+0
  40
 0.0
  41
@@ -2769,7 +2867,7 @@ OpenSans-SemiBoldItalic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2789,7 +2887,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-Bold
  70
-     0
+0
  40
 0.0
  41
@@ -2797,7 +2895,7 @@ OpenSans-Bold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2817,7 +2915,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-BoldItalic
  70
-     0
+0
  40
 0.0
  41
@@ -2825,7 +2923,7 @@ OpenSans-BoldItalic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2845,7 +2943,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-ExtraBold
  70
-     0
+0
  40
 0.0
  41
@@ -2853,7 +2951,7 @@ OpenSans-ExtraBold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2873,7 +2971,7 @@ AcDbTextStyleTableRecord
   2
 OpenSans-ExtraBoldItalic
  70
-     0
+0
  40
 0.0
  41
@@ -2881,7 +2979,7 @@ OpenSans-ExtraBoldItalic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2901,7 +2999,7 @@ AcDbTextStyleTableRecord
   2
 OpenSansCondensed-Bold
  70
-     0
+0
  40
 0.0
  41
@@ -2909,7 +3007,7 @@ OpenSansCondensed-Bold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2929,7 +3027,7 @@ AcDbTextStyleTableRecord
   2
 OpenSansCondensed-Light
  70
-     0
+0
  40
 0.0
  41
@@ -2937,7 +3035,7 @@ OpenSansCondensed-Light
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2957,7 +3055,7 @@ AcDbTextStyleTableRecord
   2
 OpenSansCondensed-Italic
  70
-     0
+0
  40
 0.0
  41
@@ -2965,7 +3063,7 @@ OpenSansCondensed-Italic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -2985,7 +3083,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSans
  70
-     0
+0
  40
 0.0
  41
@@ -2993,7 +3091,7 @@ LiberationSans
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3013,7 +3111,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSans-Bold
  70
-     0
+0
  40
 0.0
  41
@@ -3021,7 +3119,7 @@ LiberationSans-Bold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3041,7 +3139,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSans-BoldItalic
  70
-     0
+0
  40
 0.0
  41
@@ -3049,7 +3147,7 @@ LiberationSans-BoldItalic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3069,7 +3167,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSans-Italic
  70
-     0
+0
  40
 0.0
  41
@@ -3077,7 +3175,7 @@ LiberationSans-Italic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3097,7 +3195,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSerif
  70
-     0
+0
  40
 0.0
  41
@@ -3105,7 +3203,7 @@ LiberationSerif
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3125,7 +3223,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSerif-Bold
  70
-     0
+0
  40
 0.0
  41
@@ -3133,7 +3231,7 @@ LiberationSerif-Bold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3153,7 +3251,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSerif-BoldItalic
  70
-     0
+0
  40
 0.0
  41
@@ -3161,7 +3259,7 @@ LiberationSerif-BoldItalic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3181,7 +3279,7 @@ AcDbTextStyleTableRecord
   2
 LiberationSerif-Italic
  70
-     0
+0
  40
 0.0
  41
@@ -3189,7 +3287,7 @@ LiberationSerif-Italic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3209,7 +3307,7 @@ AcDbTextStyleTableRecord
   2
 LiberationMono
  70
-     0
+0
  40
 0.0
  41
@@ -3217,7 +3315,7 @@ LiberationMono
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3237,7 +3335,7 @@ AcDbTextStyleTableRecord
   2
 LiberationMono-Bold
  70
-     0
+0
  40
 0.0
  41
@@ -3245,7 +3343,7 @@ LiberationMono-Bold
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3265,7 +3363,7 @@ AcDbTextStyleTableRecord
   2
 LiberationMono-BoldItalic
  70
-     0
+0
  40
 0.0
  41
@@ -3273,7 +3371,7 @@ LiberationMono-BoldItalic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3293,7 +3391,7 @@ AcDbTextStyleTableRecord
   2
 LiberationMono-Italic
  70
-     0
+0
  40
 0.0
  41
@@ -3301,7 +3399,7 @@ LiberationMono-Italic
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3321,7 +3419,7 @@ AcDbTextStyleTableRecord
   2
 TB_PLAIN
  70
-     0
+0
  40
 0.0
  41
@@ -3329,7 +3427,7 @@ TB_PLAIN
  50
 0.0
  71
-     0
+0
  42
 2.5
   3
@@ -3341,7 +3439,63 @@ ACAD
 1000
 Arial
 1071
-       34
+34
+  0
+STYLE
+  5
+16E
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+MAG_TB
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+Montserrat-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+16F
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+MAG_TB_BOLD
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+Montserrat-SemiBold.ttf
+  4
+
   0
 ENDTAB
   0
@@ -3355,7 +3509,7 @@ VIEW
 100
 AcDbSymbolTable
  70
-     0
+0
   0
 ENDTAB
   0
@@ -3369,7 +3523,7 @@ UCS
 100
 AcDbSymbolTable
  70
-     0
+0
   0
 ENDTAB
   0
@@ -3383,7 +3537,7 @@ APPID
 100
 AcDbSymbolTable
  70
-     4
+4
   0
 APPID
   5
@@ -3397,7 +3551,7 @@ AcDbRegAppTableRecord
   2
 ACAD
  70
-     0
+0
   0
 APPID
   5
@@ -3411,7 +3565,7 @@ AcDbRegAppTableRecord
   2
 HATCHBACKGROUNDCOLOR
  70
-     0
+0
   0
 APPID
   5
@@ -3425,7 +3579,7 @@ AcDbRegAppTableRecord
   2
 EZDXF
  70
-     0
+0
   0
 APPID
   5
@@ -3439,7 +3593,7 @@ AcDbRegAppTableRecord
   2
 ACAD_NAV_VCDISPLAY
  70
-     0
+0
   0
 ENDTAB
   0
@@ -3453,11 +3607,9 @@ DIMSTYLE
 100
 AcDbSymbolTable
  70
-    12
+12
 100
 AcDbDimStyleTable
- 71
-     0
   0
 DIMSTYLE
 105
@@ -3471,7 +3623,9 @@ AcDbDimStyleTableRecord
   2
 Standard
  70
-     0
+0
+ 40
+1.0
  41
 2.5
  42
@@ -3480,44 +3634,118 @@ Standard
 3.75
  44
 1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-     8
- 79
-     3
 140
 2.5
 141
 2.5
+142
+0.0
 143
 0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
 147
 0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
 278
-    44
+44
+279
+0
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3531,7 +3759,9 @@ AcDbDimStyleTableRecord
   2
 EZDXF
  70
-     0
+0
+ 40
+1.0
  41
 0.175
  42
@@ -3540,54 +3770,122 @@ EZDXF
 3.75
  44
 0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.25
 141
 2.5
+142
+0.0
 143
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
 342
 74
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3601,7 +3899,9 @@ AcDbDimStyleTableRecord
   2
 EZ_M_100_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.25
  42
@@ -3610,18 +3910,16 @@ EZ_M_100_H25_CM
 3.75
  44
 0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.25
 141
@@ -3632,32 +3930,100 @@ EZ_M_100_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3671,25 +4037,27 @@ AcDbDimStyleTableRecord
   2
 EZ_M_50_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.125
+ 42
+0.625
  43
 3.75
  44
 0.1875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.125
 141
@@ -3700,32 +4068,100 @@ EZ_M_50_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.05
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3739,7 +4175,9 @@ AcDbDimStyleTableRecord
   2
 EZ_M_25_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.0625
  42
@@ -3748,18 +4186,16 @@ EZ_M_25_H25_CM
 3.75
  44
 0.09375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.0625
 141
@@ -3770,32 +4206,100 @@ EZ_M_25_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.025
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3809,7 +4313,9 @@ AcDbDimStyleTableRecord
   2
 EZ_M_20_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.05
  42
@@ -3818,18 +4324,16 @@ EZ_M_20_H25_CM
 3.75
  44
 0.075
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.05
 141
@@ -3840,32 +4344,100 @@ EZ_M_20_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.02
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3879,7 +4451,9 @@ AcDbDimStyleTableRecord
   2
 EZ_M_10_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.025
  42
@@ -3888,18 +4462,16 @@ EZ_M_10_H25_CM
 3.75
  44
 0.0375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.025
 141
@@ -3910,32 +4482,100 @@ EZ_M_10_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.01
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -3949,7 +4589,9 @@ AcDbDimStyleTableRecord
   2
 EZ_M_5_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.0125
  42
@@ -3958,18 +4600,16 @@ EZ_M_5_H25_CM
 3.75
  44
 0.01875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.0125
 141
@@ -3980,32 +4620,100 @@ EZ_M_5_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.005
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -4019,7 +4727,9 @@ AcDbDimStyleTableRecord
   2
 EZ_M_1_H25_CM
  70
-     0
+0
+ 40
+1.0
  41
 0.0025
  42
@@ -4028,18 +4738,16 @@ EZ_M_1_H25_CM
 3.75
  44
 0.00375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.0025
 141
@@ -4050,32 +4758,100 @@ EZ_M_1_H25_CM
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -4089,7 +4865,9 @@ AcDbDimStyleTableRecord
   2
 EZ_RADIUS
  70
-     0
+0
+ 40
+1.0
  41
 0.25
  42
@@ -4098,52 +4876,122 @@ EZ_RADIUS
 3.75
  44
 0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     3
 140
 0.25
 141
+0.0
+142
 0.0
 143
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     1
+1
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
 342
 84
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -4157,7 +5005,9 @@ AcDbDimStyleTableRecord
   2
 EZ_RADIUS_INSIDE
  70
-     0
+0
+ 40
+1.0
  41
 0.25
  42
@@ -4166,52 +5016,122 @@ EZ_RADIUS_INSIDE
 3.75
  44
 0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 78
-    12
- 79
-     3
 140
 0.25
 141
+0.0
+142
 0.0
 143
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
 171
-     3
+3
+172
+1
+173
+0
 174
-     1
+1
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
 289
-     0
+0
+290
+0
 340
 4C
 342
 84
+371
+-2
+372
+-2
   0
 DIMSTYLE
 105
@@ -4225,7 +5145,9 @@ AcDbDimStyleTableRecord
   2
 EZ_CURVED
  70
-     0
+0
+ 40
+1.0
  41
 0.25
  42
@@ -4234,54 +5156,122 @@ EZ_CURVED
 3.75
  44
 0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
  49
 2.5
- 73
-     0
- 74
-     0
- 77
-     1
- 78
-    12
- 79
-     2
- 90
-        2
 140
 0.25
 141
 2.5
+142
+0.0
 143
 0.03937007874
 144
 100.0
+145
+0.0
 146
 0.5
 147
 0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+2
+ 90
+2
+170
+0
 171
-     3
+3
 172
-     1
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
 179
-     2
+2
 271
-     2
+2
 272
-     2
+2
+273
+2
 274
-     3
+3
+275
+0
+276
+0
+277
+2
+278
+44
 279
-     2
+2
+280
+0
+281
+0
+282
+0
 283
-     0
+0
 284
-     8
+8
+285
+0
+286
+0
 288
-     1
+1
+289
+3
+290
+0
 340
 4C
+371
+-2
+372
+-2
   0
 ENDTAB
   0
@@ -4295,7 +5285,7 @@ BLOCK_RECORD
 100
 AcDbSymbolTable
  70
-     4
+6
   0
 BLOCK_RECORD
   5
@@ -4311,11 +5301,11 @@ AcDbBlockTableRecord
 340
 1A
  70
-     0
+0
 280
-     1
+1
 281
-     0
+0
   0
 BLOCK_RECORD
   5
@@ -4331,11 +5321,11 @@ AcDbBlockTableRecord
 340
 1E
  70
-     0
+0
 280
-     1
+1
 281
-     0
+0
   0
 BLOCK_RECORD
   5
@@ -4351,11 +5341,11 @@ _ARCHTICK
 340
 0
  70
-     0
+0
 280
-     1
+1
 281
-     0
+0
   0
 BLOCK_RECORD
   5
@@ -4371,11 +5361,11 @@ _CLOSEDFILLED
 340
 0
  70
-     0
+0
 280
-     1
+1
 281
-     0
+0
   0
 BLOCK_RECORD
   5
@@ -4391,21 +5381,15 @@ _CLOSEDBLANK
 340
 0
  70
-     0
+0
 280
-     1
+1
 281
-     0
+0
   0
 BLOCK_RECORD
   5
-93
-102
-{ACAD_XDICTIONARY
-360
-144
-102
-}
+169
 330
 9
 100
@@ -4416,18 +5400,12 @@ AcDbBlockTableRecord
 MAGNARAB_LAUNDRY_PROJECTS_TITLEBLOCK_A1
 340
 0
-102
-{BLKREFS
-331
-DC
-102
-}
  70
-     4
+0
 280
-     1
+1
 281
-     0
+0
   0
 ENDTAB
   0
@@ -4451,7 +5429,7 @@ AcDbBlockBegin
   2
 *Model_Space
  70
-     0
+0
  10
 0.0
  20
@@ -4483,7 +5461,7 @@ BLOCK
 100
 AcDbEntity
  67
-     1
+1
   8
 0
 100
@@ -4491,7 +5469,7 @@ AcDbBlockBegin
   2
 *Paper_Space
  70
-     0
+0
  10
 0.0
  20
@@ -4511,7 +5489,7 @@ ENDBLK
 100
 AcDbEntity
  67
-     1
+1
   8
 0
 100
@@ -4531,7 +5509,7 @@ AcDbBlockBegin
   2
 _ARCHTICK
  70
-     0
+0
  10
 0.0
  20
@@ -4555,13 +5533,13 @@ AcDbEntity
   6
 ByBlock
  62
-     0
+0
 100
 AcDbPolyline
  90
-        2
+2
  70
-     0
+0
  43
 0.15
  10
@@ -4599,7 +5577,7 @@ AcDbBlockBegin
   2
 _CLOSEDFILLED
  70
-     0
+0
  10
 0.0
  20
@@ -4623,7 +5601,7 @@ AcDbEntity
   6
 ByBlock
  62
-     0
+0
 100
 AcDbTrace
  10
@@ -4677,7 +5655,7 @@ AcDbBlockBegin
   2
 _CLOSEDBLANK
  70
-     0
+0
  10
 0.0
  20
@@ -4701,15 +5679,13 @@ AcDbEntity
   6
 ByBlock
  62
-     0
+0
 100
 AcDbPolyline
  90
-        3
+3
  70
-     1
- 43
-0.0
+1
  10
 -1.0
  20
@@ -4737,9 +5713,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-94
+16A
 330
-93
+169
 100
 AcDbEntity
   8
@@ -4749,7 +5725,7 @@ AcDbBlockBegin
   2
 MAGNARAB_LAUNDRY_PROJECTS_TITLEBLOCK_A1
  70
-     2
+2
  10
 0.0
  20
@@ -4763,17 +5739,17 @@ MAGNARAB_LAUNDRY_PROJECTS_TITLEBLOCK_A1
   0
 HATCH
   5
-10B
+170
 330
-93
+169
 100
 AcDbEntity
   8
-TB_BACKGROUND
+TB_ACCENT
  62
-     7
+7
 420
- 15857651
+952432
 100
 AcDbHatch
  10
@@ -4791,157 +5767,253 @@ AcDbHatch
   2
 SOLID
  70
-     1
+1
  71
-     0
+0
  91
-        1
+1
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-        4
+4
  10
-198.0
+0.0
  20
-48.7
+53.6
  10
 811.0
  20
-48.7
+53.6
  10
 811.0
  20
 55.0
  10
-198.0
+0.0
  20
 55.0
  97
-        0
+0
  75
-     1
+1
  76
-     1
+1
  98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
+0
   0
-HATCH
+LINE
   5
-10C
+171
 330
-93
+169
 100
 AcDbEntity
   8
-TB_BACKGROUND
- 62
-     7
+TB_FRAME
+370
+35
 420
- 15857651
+866341
 100
-AcDbHatch
+AcDbLine
  10
 0.0
  20
 0.0
  30
 0.0
-210
+ 11
+811.0
+ 21
 0.0
-220
+ 31
 0.0
-230
-1.0
-  2
-SOLID
- 70
-     1
- 71
-     0
- 91
-        1
- 92
-        3
- 72
-     0
- 73
-     1
- 93
-        4
+  0
+LINE
+  5
+172
+330
+169
+100
+AcDbEntity
+  8
+TB_FRAME
+370
+35
+420
+866341
+100
+AcDbLine
  10
-198.0
+0.0
  20
-18.7
+0.0
+ 30
+0.0
+ 11
+0.0
+ 21
+53.6
+ 31
+0.0
+  0
+LINE
+  5
+173
+330
+169
+100
+AcDbEntity
+  8
+TB_FRAME
+370
+35
+420
+866341
+100
+AcDbLine
  10
 811.0
  20
-18.7
- 10
+0.0
+ 30
+0.0
+ 11
 811.0
- 20
-25.0
- 10
-198.0
- 20
-25.0
- 97
-        0
- 75
-     1
- 76
-     1
- 98
-        0
-450
-        0
-451
-        0
-460
+ 21
+53.6
+ 31
 0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
   0
-HATCH
+LINE
   5
-10D
+174
 330
-93
+169
 100
 AcDbEntity
   8
-TB_LOGO_SILVER
- 62
-   250
+TB_FRAME
+370
+35
 420
-  4210752
+866341
+100
+AcDbLine
+ 10
+0.0
+ 20
+53.6
+ 30
+0.0
+ 11
+811.0
+ 21
+53.6
+ 31
+0.0
+  0
+LINE
+  5
+175
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+165.0
+ 20
+0.0
+ 30
+0.0
+ 11
+165.0
+ 21
+53.6
+ 31
+0.0
+  0
+LINE
+  5
+176
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+466.0
+ 20
+0.0
+ 30
+0.0
+ 11
+466.0
+ 21
+53.6
+ 31
+0.0
+  0
+LINE
+  5
+177
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+681.0
+ 20
+0.0
+ 30
+0.0
+ 11
+681.0
+ 21
+53.6
+ 31
+0.0
+  0
+HATCH
+  5
+178
+330
+169
+100
+AcDbEntity
+  8
+TB_LOGO
+ 62
+7
+420
+820846
 100
 AcDbHatch
  10
@@ -4959,129 +6031,77 @@ AcDbHatch
   2
 SOLID
  70
-     1
+1
  71
-     0
+0
  91
-        1
+1
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-       18
+9
  10
-26.09862068965517
+17.040375381929287
  20
-18.31233243967829
+23.532082060235705
  10
-26.09862068965517
+8.481885639458751
  20
-8.446380697050933
+23.532082060235705
  10
-27.47172413793104
+8.481885639458751
  20
-8.446380697050933
+34.52007856831078
  10
-27.59655172413793
+8.481885639458751
  20
-8.323056300268099
+45.50807507638586
  10
-39.08068965517241
+17.040375381929287
  20
-8.323056300268099
+45.50807507638586
  10
-39.08068965517241
+25.598865124399826
  20
-10.4195710455764
+45.50807507638586
  10
-28.34551724137931
+25.598865124399826
  20
-10.4195710455764
+34.52007856831078
  10
-28.22068965517241
+25.598865124399826
  20
-10.54289544235924
+23.532082060235705
  10
-28.22068965517241
+17.040375381929287
  20
-12.14611260053619
- 10
-28.34551724137931
- 20
-12.26943699731903
- 10
-39.08068965517241
- 20
-12.26943699731903
- 10
-39.08068965517241
- 20
-14.36595174262734
- 10
-28.34551724137931
- 20
-14.36595174262734
- 10
-28.22068965517241
- 20
-14.48927613941019
- 10
-28.22068965517241
- 20
-16.09249329758712
- 10
-28.34551724137931
- 20
-16.21581769436997
- 10
-39.08068965517241
- 20
-16.21581769436997
- 10
-39.08068965517241
- 20
-18.31233243967829
+23.532082060235705
  97
-        0
+0
  75
-     1
+1
  76
-     1
+1
  98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
+0
   0
 HATCH
   5
-10E
+179
 330
-93
+169
 100
 AcDbEntity
   8
-TB_LOGO_SILVER
+TB_LOGO
  62
-   250
+7
 420
-  4210752
+0
 100
 AcDbHatch
  10
@@ -5099,193 +6119,77 @@ AcDbHatch
   2
 SOLID
  70
-     1
+1
  71
-     0
+0
  91
-        1
+1
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-       34
+9
  10
-10.86965517241379
+17.045395024006986
  20
-21.02546916890081
+24.385421213443912
  10
-10.86965517241379
+9.345264076822348
  20
-18.92895442359249
+24.385421213443912
  10
-16.23724137931034
+9.345264076822348
  20
-18.92895442359249
+34.52007856831078
  10
-16.36206896551724
+9.345264076822348
  20
-18.80563002680965
+44.654735923177654
  10
-16.36206896551724
+17.043387167175908
  20
-14.48927613941019
+44.652728066346576
  10
-16.23724137931034
+24.740506329113924
  20
-14.36595174262734
+44.649716281099955
  10
-13.11655172413793
+24.74351811436054
  20
-14.36595174262734
+34.517066783064166
  10
-12.99172413793103
+24.74552597119162
  20
-14.48927613941019
+24.385421213443912
  10
-12.99172413793103
+17.045395024006986
  20
-18.31233243967829
- 10
-10.86965517241379
- 20
-18.31233243967829
- 10
-10.86965517241379
- 20
-8.446380697050933
- 10
-12.99172413793103
- 20
-8.446380697050933
- 10
-12.99172413793103
- 20
-12.14611260053619
- 10
-13.11655172413793
- 20
-12.26943699731903
- 10
-16.23724137931034
- 20
-12.26943699731903
- 10
-16.36206896551724
- 20
-12.14611260053619
- 10
-16.36206896551724
- 20
-11.15951742627346
- 10
-18.48413793103448
- 20
-11.15951742627346
- 10
-18.48413793103448
- 20
-12.14611260053619
- 10
-18.60896551724137
- 20
-12.26943699731903
- 10
-21.60482758620689
- 20
-12.26943699731903
- 10
-21.72965517241379
- 20
-12.14611260053619
- 10
-21.72965517241379
- 20
-8.446380697050933
- 10
-23.85172413793104
- 20
-8.446380697050933
- 10
-23.85172413793104
- 20
-18.31233243967829
- 10
-21.72965517241379
- 20
-18.31233243967829
- 10
-21.72965517241379
- 20
-14.48927613941019
- 10
-21.60482758620689
- 20
-14.36595174262734
- 10
-18.60896551724137
- 20
-14.36595174262734
- 10
-18.48413793103448
- 20
-14.48927613941019
- 10
-18.48413793103448
- 20
-18.80563002680965
- 10
-18.60896551724137
- 20
-18.92895442359249
- 10
-23.85172413793104
- 20
-18.92895442359249
- 10
-23.85172413793104
- 20
-21.02546916890081
+24.385421213443912
  97
-        0
+0
  75
-     1
+1
  76
-     1
+1
  98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
+0
   0
 HATCH
   5
-10F
+17A
 330
-93
+169
 100
 AcDbEntity
   8
-TB_LOGO_SILVER
+TB_LOGO
  62
-   250
+7
 420
-  4210752
+12107201
 100
 AcDbHatch
  10
@@ -5303,105 +6207,1073 @@ AcDbHatch
   2
 SOLID
  70
-     1
+1
  71
-     0
+0
  91
-        1
+7
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-       12
+31
  10
-26.09862068965517
+18.51514622435618
  20
-28.91823056300268
+25.24578786556089
  10
-26.09862068965517
+18.24508948057617
  20
-18.92895442359249
+25.241772151898736
  10
-37.58275862068965
+17.9067656045395
  20
-18.92895442359249
+25.24578786556089
  10
-37.70758620689655
+17.567437800087298
  20
-19.05227882037533
+25.24879965080751
  10
-39.08068965517241
+17.567437800087298
  20
-19.05227882037533
+27.64316892186818
  10
-39.08068965517241
+17.567437800087298
  20
-28.91823056300268
+30.036534264513314
  10
-36.95862068965518
+17.926844172850284
  20
-28.91823056300268
+30.03954604975993
  10
-36.95862068965518
+18.28524661719773
  20
-21.14879356568365
+30.042557835006548
  10
-36.83379310344828
+21.023963334788302
  20
-21.02546916890081
+30.03954604975993
  10
-28.34551724137931
+23.761676123963333
  20
-21.02546916890081
+30.036534264513314
  10
-28.22068965517241
+23.759668267132255
  20
-21.14879356568365
+29.527542557835005
  10
-28.22068965517241
+23.756656481885642
  20
-28.91823056300268
+29.0185508511567
+ 10
+21.173548668703624
+ 20
+29.015539065910083
+ 10
+18.591444783937146
+ 20
+29.013531209079005
+ 10
+18.591444783937146
+ 20
+28.5868616324749
+ 10
+18.591444783937146
+ 20
+28.160192055870798
+ 10
+21.173548668703624
+ 20
+28.15818419903972
+ 10
+23.756656481885642
+ 20
+28.155172413793103
+ 10
+23.756656481885642
+ 20
+27.64316892186818
+ 10
+23.756656481885642
+ 20
+27.131165429943255
+ 10
+21.173548668703624
+ 20
+27.12815364469664
+ 10
+18.591444783937146
+ 20
+27.12614578786556
+ 10
+18.593452640768223
+ 20
+26.696464426014842
+ 10
+18.59646442601484
+ 20
+26.26778699257966
+ 10
+21.179572239196858
+ 20
+26.26477520733304
+ 10
+23.761676123963333
+ 20
+26.262767350501964
+ 10
+23.761676123963333
+ 20
+25.755783500654736
+ 10
+23.761676123963333
+ 20
+25.24879965080751
+ 10
+21.27394151025753
+ 20
+25.24879965080751
+ 10
+18.785202968136183
+ 20
+25.24879965080751
+ 10
+18.51514622435618
+ 20
+25.24578786556089
  97
-        0
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+51
+ 10
+10.841117415975557
+ 20
+25.24879965080751
+ 10
+10.329113924050633
+ 20
+25.24879965080751
+ 10
+10.329113924050633
+ 20
+27.64316892186818
+ 10
+10.329113924050633
+ 20
+30.037538192928853
+ 10
+10.841117415975557
+ 20
+30.037538192928853
+ 10
+11.35312090790048
+ 20
+30.037538192928853
+ 10
+11.35312090790048
+ 20
+29.098865124399826
+ 10
+11.35312090790048
+ 20
+28.160192055870798
+ 10
+12.131165429943255
+ 20
+28.160192055870798
+ 10
+12.909209951986032
+ 20
+28.160192055870798
+ 10
+12.909209951986032
+ 20
+29.25447402880838
+ 10
+12.909209951986032
+ 20
+30.34875600174596
+ 10
+11.619161938018333
+ 20
+30.34875600174596
+ 10
+10.329113924050633
+ 20
+30.34875600174596
+ 10
+10.329113924050633
+ 20
+30.859755565255348
+ 10
+10.329113924050633
+ 20
+31.37075512876473
+ 10
+11.874159755565255
+ 20
+31.37477084242689
+ 10
+13.41820165866434
+ 20
+31.378786556089043
+ 10
+14.971278917503273
+ 20
+31.37477084242689
+ 10
+16.52335224792667
+ 20
+31.37075512876473
+ 10
+16.52335224792667
+ 20
+30.859755565255348
+ 10
+16.52335224792667
+ 20
+30.34875600174596
+ 10
+15.230292448712353
+ 20
+30.346748144914883
+ 10
+13.938236577913575
+ 20
+30.343736359668267
+ 10
+13.935224792666958
+ 20
+29.252466171977304
+ 10
+13.93321693583588
+ 20
+28.160192055870798
+ 10
+14.716281099956351
+ 20
+28.160192055870798
+ 10
+15.499345264076823
+ 20
+28.160192055870798
+ 10
+15.499345264076823
+ 20
+29.098865124399826
+ 10
+15.499345264076823
+ 20
+30.037538192928853
+ 10
+16.011348756001745
+ 20
+30.037538192928853
+ 10
+16.52335224792667
+ 20
+30.037538192928853
+ 10
+16.52335224792667
+ 20
+27.64316892186818
+ 10
+16.52335224792667
+ 20
+25.24879965080751
+ 10
+16.011348756001745
+ 20
+25.24879965080751
+ 10
+15.499345264076823
+ 20
+25.24879965080751
+ 10
+15.499345264076823
+ 20
+26.187472719336533
+ 10
+15.499345264076823
+ 20
+27.12614578786556
+ 10
+14.716281099956351
+ 20
+27.12614578786556
+ 10
+13.93321693583588
+ 20
+27.12614578786556
+ 10
+13.93321693583588
+ 20
+26.850065473592316
+ 10
+13.93321693583588
+ 20
+26.573985159319076
+ 10
+13.421213443910956
+ 20
+26.573985159319076
+ 10
+12.909209951986032
+ 20
+26.573985159319076
+ 10
+12.909209951986032
+ 20
+26.850065473592316
+ 10
+12.909209951986032
+ 20
+27.12614578786556
+ 10
+12.131165429943255
+ 20
+27.12614578786556
+ 10
+11.35312090790048
+ 20
+27.12614578786556
+ 10
+11.35312090790048
+ 20
+26.187472719336533
+ 10
+11.35312090790048
+ 20
+25.24879965080751
+ 10
+10.841117415975557
+ 20
+25.24879965080751
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+17
+ 10
+20.661545176778702
+ 20
+30.360803142732433
+ 10
+17.567437800087298
+ 20
+30.35879528590135
+ 10
+17.569445656918376
+ 20
+32.7601920558708
+ 10
+17.572457442164996
+ 20
+35.16259275425578
+ 10
+18.0814491488433
+ 20
+35.1656045395024
+ 10
+18.591444783937146
+ 20
+35.16761239633348
+ 10
+18.591444783937146
+ 20
+33.27520733304234
+ 10
+18.591444783937146
+ 20
+31.382802269751203
+ 10
+20.664556962025316
+ 20
+31.382802269751203
+ 10
+22.73766914011349
+ 20
+31.382802269751203
+ 10
+22.73766914011349
+ 20
+33.27520733304234
+ 10
+22.73766914011349
+ 20
+35.16761239633348
+ 10
+23.247664775207333
+ 20
+35.1656045395024
+ 10
+23.756656481885642
+ 20
+35.16259275425578
+ 10
+23.756656481885642
+ 20
+32.76320384111742
+ 10
+23.756656481885642
+ 20
+30.36381492797905
+ 10
+20.661545176778702
+ 20
+30.360803142732433
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+17
+ 10
+13.426233085988653
+ 20
+31.663902226102138
+ 10
+10.329113924050633
+ 20
+31.663902226102138
+ 10
+10.329113924050633
+ 20
+34.063291139240505
+ 10
+10.329113924050633
+ 20
+36.46268005237887
+ 10
+10.839109559144479
+ 20
+36.460672195547794
+ 10
+11.348101265822784
+ 20
+36.45766041030118
+ 10
+11.351113051069403
+ 20
+34.57328677433435
+ 10
+11.35312090790048
+ 20
+32.68790920995198
+ 10
+13.426233085988653
+ 20
+32.68790920995198
+ 10
+15.499345264076823
+ 20
+32.68790920995198
+ 10
+15.499345264076823
+ 20
+34.575294631165434
+ 10
+15.499345264076823
+ 20
+36.46268005237887
+ 10
+16.009340899170667
+ 20
+36.460672195547794
+ 10
+16.518332605848975
+ 20
+36.45766041030118
+ 10
+16.52134439109559
+ 20
+34.06128328240943
+ 10
+16.52335224792667
+ 20
+31.663902226102138
+ 10
+13.426233085988653
+ 20
+31.663902226102138
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+53
+ 10
+12.728502837189001
+ 20
+32.999127018769094
+ 10
+12.216499345264076
+ 20
+32.999127018769094
+ 10
+12.216499345264076
+ 20
+36.748799650807506
+ 10
+12.216499345264076
+ 20
+40.498472282845924
+ 10
+11.784810126582279
+ 20
+40.498472282845924
+ 10
+11.35312090790048
+ 20
+40.498472282845924
+ 10
+11.35312090790048
+ 20
+38.61108686163247
+ 10
+11.35312090790048
+ 20
+36.723701440419035
+ 10
+10.841117415975557
+ 20
+36.723701440419035
+ 10
+10.329113924050633
+ 20
+36.723701440419035
+ 10
+10.329113924050633
+ 20
+39.1230903535574
+ 10
+10.329113924050633
+ 20
+41.52247926669577
+ 10
+11.272806634657355
+ 20
+41.52247926669577
+ 10
+12.216499345264076
+ 20
+41.52247926669577
+ 10
+12.216499345264076
+ 20
+42.14491488432999
+ 10
+12.216499345264076
+ 20
+42.76735050196421
+ 10
+11.272806634657355
+ 20
+42.76735050196421
+ 10
+10.329113924050633
+ 20
+42.76735050196421
+ 10
+10.329113924050633
+ 20
+43.27935399388913
+ 10
+10.329113924050633
+ 20
+43.79135748581406
+ 10
+13.426233085988653
+ 20
+43.79135748581406
+ 10
+16.52335224792667
+ 20
+43.79135748581406
+ 10
+16.52335224792667
+ 20
+43.27935399388913
+ 10
+16.52335224792667
+ 20
+42.76735050196421
+ 10
+14.881929288520297
+ 20
+42.76735050196421
+ 10
+13.240506329113924
+ 20
+42.76735050196421
+ 10
+13.240506329113924
+ 20
+42.14491488432999
+ 10
+13.240506329113924
+ 20
+41.52247926669577
+ 10
+14.876909646442602
+ 20
+41.52247926669577
+ 10
+16.513312963771277
+ 20
+41.52247926669577
+ 10
+16.513312963771277
+ 20
+40.06678306416412
+ 10
+16.513312963771277
+ 20
+38.61108686163247
+ 10
+15.926014840680924
+ 20
+38.609079004801394
+ 10
+15.33972064600611
+ 20
+38.60606721955478
+ 10
+15.925010912265385
+ 20
+37.66739415102575
+ 10
+16.50929725010912
+ 20
+36.728721082496726
+ 10
+15.911959842863379
+ 20
+36.725709297250106
+ 10
+15.314622435617634
+ 20
+36.723701440419035
+ 10
+15.302575294631165
+ 20
+36.7357485814055
+ 10
+15.290528153644697
+ 20
+36.748799650807506
+ 10
+14.400043649061544
+ 20
+38.179397642950676
+ 10
+13.509559144478393
+ 20
+39.609995635093846
+ 10
+13.497512003491925
+ 20
+39.62405063291139
+ 10
+13.486468790920995
+ 20
+39.638105630728944
+ 10
+14.487385421213444
+ 20
+39.63107813182016
+ 10
+15.489305979921433
+ 20
+39.62405063291139
+ 10
+15.489305979921433
+ 20
+40.060759493670886
+ 10
+15.489305979921433
+ 20
+40.498472282845924
+ 10
+14.364906154517678
+ 20
+40.498472282845924
+ 10
+13.240506329113924
+ 20
+40.498472282845924
+ 10
+13.240506329113924
+ 20
+36.748799650807506
+ 10
+13.240506329113924
+ 20
+32.999127018769094
+ 10
+12.728502837189001
+ 20
+32.999127018769094
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+39
+ 10
+20.36036665211698
+ 20
+34.1737232649498
+ 10
+19.794151025752946
+ 20
+34.1737232649498
+ 10
+19.79917066783064
+ 20
+34.185770405936275
+ 10
+19.8031863814928
+ 20
+34.19882147533828
+ 10
+20.001964207769532
+ 20
+34.84635530336098
+ 10
+20.200742034046268
+ 20
+35.493889131383675
+ 10
+20.204757747708427
+ 20
+35.506940200785685
+ 10
+20.20977738978612
+ 20
+35.51898734177215
+ 10
+18.88860759493671
+ 20
+35.51898734177215
+ 10
+17.567437800087298
+ 20
+35.51898734177215
+ 10
+17.569445656918376
+ 20
+37.91636839807944
+ 10
+17.572457442164996
+ 20
+40.312745525971195
+ 10
+18.0814491488433
+ 20
+40.31575731121781
+ 10
+18.591444783937146
+ 20
+40.317765168048886
+ 10
+18.591444783937146
+ 20
+38.43037974683544
+ 10
+18.591444783937146
+ 20
+36.542994325622
+ 10
+19.557223919685725
+ 20
+36.545002182453075
+ 10
+20.524006983849848
+ 20
+36.548013967699696
+ 10
+21.33819292885203
+ 20
+39.20340462680052
+ 10
+22.15237887385421
+ 20
+41.85879528590135
+ 10
+22.95150589262331
+ 20
+41.86180707114797
+ 10
+23.751636839807944
+ 20
+41.86381492797905
+ 10
+23.751636839807944
+ 20
+39.459406372762984
+ 10
+23.751636839807944
+ 20
+37.05499781754692
+ 10
+23.23963334788302
+ 20
+37.05499781754692
+ 10
+22.7276298559581
+ 20
+37.05499781754692
+ 10
+22.72562199912702
+ 20
+38.535792230467045
+ 10
+22.7226102138804
+ 20
+40.01658664338717
+ 10
+22.189524225229157
+ 20
+38.28179834133566
+ 10
+21.656438236577912
+ 20
+36.548013967699696
+ 10
+22.7045395024007
+ 20
+36.545002182453075
+ 10
+23.751636839807944
+ 20
+36.542994325622
+ 10
+23.751636839807944
+ 20
+36.030990833697075
+ 10
+23.751636839807944
+ 20
+35.51898734177215
+ 10
+22.544914884329987
+ 20
+35.516979484941075
+ 10
+21.33819292885203
+ 20
+35.513967699694454
+ 10
+21.132387603666523
+ 20
+34.8443474465299
+ 10
+20.926582278481014
+ 20
+34.1737232649498
+ 10
+20.36036665211698
+ 20
+34.1737232649498
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+35
+ 10
+20.031078131820166
+ 20
+37.70755128764732
+ 10
+19.468878219118288
+ 20
+37.70755128764732
+ 10
+19.452815364469664
+ 20
+37.71959842863379
+ 10
+19.43675250982104
+ 20
+37.73264949803579
+ 10
+18.67175905718027
+ 20
+40.21737232649498
+ 10
+17.905761676123966
+ 20
+42.702095154954165
+ 10
+17.89672632038411
+ 20
+42.735224792666955
+ 10
+17.88769096464426
+ 20
+42.76735050196421
+ 10
+17.733085988651244
+ 20
+42.76735050196421
+ 10
+17.577477084242688
+ 20
+42.76735050196421
+ 10
+17.577477084242688
+ 20
+43.27935399388913
+ 10
+17.577477084242688
+ 20
+43.79135748581406
+ 10
+18.139676996944566
+ 20
+43.79135748581406
+ 10
+18.700872981230905
+ 20
+43.79135748581406
+ 10
+18.720951549541688
+ 20
+43.72509821038848
+ 10
+18.741030117852468
+ 20
+43.6588389349629
+ 10
+19.355434308162373
+ 20
+41.56665211697948
+ 10
+19.970842426887824
+ 20
+39.47446529899607
+ 10
+19.977869925796597
+ 20
+39.482496726320385
+ 10
+19.984897424705366
+ 20
+39.48952422522916
+ 10
+20.609340899170668
+ 20
+41.62287210824967
+ 10
+21.234788302051506
+ 20
+43.756219991270186
+ 10
+21.2398079441292
+ 20
+43.77328677433435
+ 10
+21.24382365779136
+ 20
+43.79135748581406
+ 10
+22.497730248799648
+ 20
+43.79135748581406
+ 10
+23.751636839807944
+ 20
+43.79135748581406
+ 10
+23.751636839807944
+ 20
+43.27935399388913
+ 10
+23.751636839807944
+ 20
+42.76735050196421
+ 10
+22.914360541248364
+ 20
+42.76735050196421
+ 10
+22.07608031427324
+ 20
+42.76735050196421
+ 10
+22.052989960715845
+ 20
+42.68904408555216
+ 10
+22.028895678742906
+ 20
+42.61174159755565
+ 10
+21.312090790048014
+ 20
+40.160148406809256
+ 10
+20.59428197293758
+ 20
+37.70755128764732
+ 10
+20.031078131820166
+ 20
+37.70755128764732
+ 97
+0
  75
-     1
+1
  76
-     1
+1
  98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
+0
   0
 HATCH
   5
-110
+17B
 330
-93
+169
 100
 AcDbEntity
   8
-TB_LOGO_SILVER
+TB_LOGO
  62
-   250
+7
 420
-  4210752
+931878
 100
 AcDbHatch
  10
@@ -5419,2647 +7291,3349 @@ AcDbHatch
   2
 SOLID
  70
-     1
+1
  71
-     0
+0
  91
-        1
+14
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-       12
+13
  10
-10.86965517241379
+32.13330238879409
  20
-31.6313672922252
+31.389772727272728
  10
-10.86965517241379
+32.13330238879409
  20
-21.64209115281501
+37.61022727272727
  10
-22.35379310344827
+33.08414329788501
  20
-21.64209115281501
+37.61022727272727
  10
-22.47862068965517
+35.55455238879409
  20
-21.76541554959785
+33.486954545454545
  10
-23.85172413793104
+37.980529661521366
  20
-21.76541554959785
+37.61022727272727
  10
-23.85172413793104
+38.93137057061227
  20
-31.6313672922252
+37.61022727272727
  10
-21.72965517241379
+38.94025693424864
  20
-31.6313672922252
+31.389772727272728
  10
-21.72965517241379
+37.84723420697591
  20
-23.86193029490616
+31.389772727272728
  10
-21.60482758620689
+37.83834784333955
  20
-23.73860589812332
+35.513045454545455
  10
-13.11655172413793
+35.79448420697591
  20
-23.73860589812332
+32.10068181818182
  10
-12.99172413793103
+35.27907511606682
  20
-23.86193029490616
+32.10068181818182
  10
-12.99172413793103
+33.23521147970318
  20
-31.6313672922252
+35.45972727272728
+ 10
+33.23521147970318
+ 20
+31.389772727272728
  97
-        0
- 75
-     1
- 76
-     1
- 98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
-  0
-HATCH
-  5
-111
-330
-93
-100
-AcDbEntity
-  8
-TB_LOGO_SILVER
- 62
-   250
-420
-  4210752
-100
-AcDbHatch
- 10
-0.0
- 20
-0.0
- 30
-0.0
-210
-0.0
-220
-0.0
-230
-1.0
-  2
-SOLID
- 70
-     1
- 71
-     0
- 91
-        1
+0
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-      174
+8
  10
-26.22344827586207
+41.20366602515773
  20
-46.80026809651474
+31.389772727272728
  10
-26.22344827586207
+44.002870570612274
  20
-44.70375335120643
+37.61022727272727
  10
-26.72275862068965
+45.14032511606682
  20
-44.70375335120643
+37.61022727272727
  10
-26.97241379310345
+47.948416025157734
  20
-44.3337801608579
+31.389772727272728
  10
-27.09724137931035
+46.739870570612275
  20
-43.59383378016086
+31.389772727272728
  10
-27.22206896551724
+46.11782511606682
  20
-43.47050938337802
+32.82936363636364
  10
-27.22206896551724
+43.007597843339546
  20
-43.22386058981233
+32.82936363636364
  10
-27.34689655172414
+42.39443875243045
  20
-43.10053619302949
- 10
-27.34689655172414
- 20
-42.8538873994638
- 10
-27.72137931034483
- 20
-41.99061662198392
- 10
-27.72137931034483
- 20
-41.62064343163538
- 10
-27.84620689655173
- 20
-41.49731903485254
- 10
-28.34551724137931
- 20
-39.77077747989277
- 10
-28.22068965517241
- 20
-39.64745308310993
- 10
-26.09862068965517
- 20
-39.64745308310993
- 10
-26.09862068965517
- 20
-29.78150134048257
- 10
-26.34827586206897
- 20
-29.78150134048257
- 10
-26.47310344827586
- 20
-29.65817694369973
- 10
-31.59103448275863
- 20
-29.65817694369973
- 10
-31.71586206896552
- 20
-29.53485254691689
- 10
-31.59103448275863
- 20
-29.41152815013405
- 10
-31.59103448275863
- 20
-29.16487935656837
- 10
-31.46620689655173
- 20
-29.04155495978552
- 10
-31.46620689655173
- 20
-28.79490616621984
- 10
-31.21655172413793
- 20
-28.30160857908848
- 10
-31.21655172413793
- 20
-27.93163538873995
- 10
-31.09172413793104
- 20
-27.80831099195711
- 10
-30.84206896551724
- 20
-26.94504021447721
- 10
-33.08896551724138
- 20
-26.94504021447721
- 10
-33.21379310344828
- 20
-27.43833780160858
- 10
-33.33862068965518
- 20
-27.56166219839143
- 10
-33.33862068965518
- 20
-27.93163538873995
- 10
-33.46344827586207
- 20
-28.05495978552279
- 10
-33.46344827586207
- 20
-28.30160857908848
- 10
-33.83793103448276
- 20
-29.16487935656837
- 10
-33.83793103448276
- 20
-29.53485254691689
- 10
-33.96275862068965
- 20
-29.65817694369973
- 10
-39.08068965517241
- 20
-29.65817694369973
- 10
-39.08068965517241
- 20
-31.75469168900804
- 10
-34.71172413793104
- 20
-31.75469168900804
- 10
-34.58689655172414
- 20
-31.8780160857909
- 10
-34.96137931034482
- 20
-32.74128686327079
- 10
-34.96137931034482
- 20
-33.11126005361931
- 10
-35.08620689655173
- 20
-33.23458445040215
- 10
-35.08620689655173
- 20
-33.48123324396783
- 10
-35.46068965517242
- 20
-34.34450402144772
- 10
-35.46068965517242
- 20
-34.71447721179625
- 10
-35.58551724137931
- 20
-34.83780160857909
- 10
-35.58551724137931
- 20
-35.08445040214477
- 10
-35.96000000000001
- 20
-35.94772117962467
- 10
-35.96000000000001
- 20
-36.31769436997319
- 10
-36.0848275862069
- 20
-36.44101876675603
- 10
-36.0848275862069
- 20
-36.68766756032172
- 10
-36.45931034482759
- 20
-37.55093833780161
- 10
-36.45931034482759
- 20
-37.92091152815014
- 10
-36.83379310344828
- 20
-38.78418230563002
- 10
-36.95862068965518
- 20
-38.66085790884719
- 10
-36.95862068965518
- 20
-32.86461126005362
- 10
-39.08068965517241
- 20
-32.86461126005362
- 10
-39.08068965517241
- 20
-42.73056300268097
- 10
-35.8351724137931
- 20
-42.73056300268097
- 10
-35.71034482758622
- 20
-42.60723860589813
- 10
-35.71034482758622
- 20
-42.36058981233244
- 10
-35.33586206896553
- 20
-41.49731903485254
- 10
-35.33586206896553
- 20
-41.12734584450402
- 10
-35.21103448275862
- 20
-41.00402144772117
- 10
-35.21103448275862
- 20
-40.7573726541555
- 10
-34.83655172413794
- 20
-39.89410187667561
- 10
-34.83655172413794
- 20
-39.52412868632708
- 10
-34.71172413793104
- 20
-39.40080428954425
- 10
-34.71172413793104
- 20
-39.15415549597855
- 10
-34.33724137931034
- 20
-38.29088471849865
- 10
-34.33724137931034
- 20
-37.92091152815014
- 10
-34.21241379310345
- 20
-37.79758713136729
- 10
-34.21241379310345
- 20
-37.55093833780161
- 10
-33.83793103448276
- 20
-36.68766756032172
- 10
-33.83793103448276
- 20
-36.31769436997319
- 10
-33.71310344827588
- 20
-36.19436997319035
- 10
-33.71310344827588
- 20
-35.94772117962467
- 10
-33.33862068965518
- 20
-35.08445040214477
- 10
-33.33862068965518
- 20
-34.71447721179625
- 10
-33.21379310344828
- 20
-34.5911528150134
- 10
-33.21379310344828
- 20
-34.34450402144772
- 10
-32.83931034482759
- 20
-33.48123324396783
- 10
-32.83931034482759
- 20
-33.11126005361931
- 10
-32.71448275862069
- 20
-32.98793565683646
- 10
-32.46482758620689
- 20
-32.00134048257373
- 10
-32.2151724137931
- 20
-31.75469168900804
- 10
-28.34551724137931
- 20
-31.75469168900804
- 10
-28.22068965517241
- 20
-31.8780160857909
- 10
-28.22068965517241
- 20
-39.52412868632708
- 10
-28.34551724137931
- 20
-39.64745308310993
- 10
-28.47034482758621
- 20
-39.52412868632708
- 10
-28.47034482758621
- 20
-39.27747989276139
- 10
-28.72
- 20
-38.78418230563002
- 10
-28.72
- 20
-38.4142091152815
- 10
-28.8448275862069
- 20
-38.29088471849865
- 10
-28.8448275862069
- 20
-38.04423592493298
- 10
-29.21931034482759
- 20
-37.18096514745308
- 10
-29.21931034482759
- 20
-36.81099195710456
- 10
-29.34413793103449
- 20
-36.68766756032172
- 10
-29.34413793103449
- 20
-36.44101876675603
- 10
-29.46896551724139
- 20
-36.31769436997319
- 10
-29.46896551724139
- 20
-36.07104557640751
- 10
-29.59379310344828
- 20
-35.94772117962467
- 10
-30.09310344827586
- 20
-34.22117962466488
- 10
-32.34
- 20
-34.22117962466488
- 10
-32.46482758620689
- 20
-34.34450402144772
- 10
-32.46482758620689
- 20
-34.71447721179625
- 10
-32.71448275862069
- 20
-35.20777479892762
- 10
-32.71448275862069
- 20
-35.57774798927614
- 10
-33.08896551724138
- 20
-36.44101876675603
- 10
-33.08896551724138
- 20
-36.81099195710456
- 10
-33.33862068965518
- 20
-37.30428954423593
- 10
-33.33862068965518
- 20
-37.67426273458446
- 10
-33.71310344827588
- 20
-38.53753351206434
- 10
-33.71310344827588
- 20
-38.90750670241287
- 10
-33.96275862068965
- 20
-39.40080428954425
- 10
-33.96275862068965
- 20
-39.77077747989277
- 10
-34.33724137931034
- 20
-40.63404825737265
- 10
-34.33724137931034
- 20
-41.00402144772117
- 10
-34.58689655172414
- 20
-41.49731903485254
- 10
-34.58689655172414
- 20
-41.86729222520106
- 10
-34.96137931034482
- 20
-42.73056300268097
- 10
-34.96137931034482
- 20
-43.10053619302949
- 10
-35.08620689655173
- 20
-43.22386058981233
- 10
-35.21103448275862
- 20
-43.96380697050939
- 10
-35.33586206896553
- 20
-44.08713136729222
- 10
-35.46068965517242
- 20
-44.5804289544236
- 10
-35.58551724137931
- 20
-44.70375335120643
- 10
-39.08068965517241
- 20
-44.70375335120643
- 10
-39.08068965517241
- 20
-46.80026809651474
- 10
-33.83793103448276
- 20
-46.80026809651474
- 10
-33.71310344827588
- 20
-46.06032171581769
- 10
-33.58827586206897
- 20
-45.93699731903485
- 10
-33.58827586206897
- 20
-45.69034852546916
- 10
-33.33862068965518
- 20
-45.19705093833779
- 10
-33.33862068965518
- 20
-44.82707774798928
- 10
-33.08896551724138
- 20
-44.3337801608579
- 10
-33.08896551724138
- 20
-43.96380697050939
- 10
-32.96413793103449
- 20
-43.84048257372653
- 10
-32.96413793103449
- 20
-43.59383378016086
- 10
-32.71448275862069
- 20
-43.10053619302949
- 10
-32.71448275862069
- 20
-42.73056300268097
- 10
-32.46482758620689
- 20
-42.2372654155496
- 10
-32.46482758620689
- 20
-41.86729222520106
- 10
-32.34
- 20
-41.74396782841824
- 10
-32.34
- 20
-41.49731903485254
- 10
-32.09034482758621
- 20
-41.00402144772117
- 10
-32.09034482758621
- 20
-40.63404825737265
- 10
-31.84068965517242
- 20
-40.14075067024129
- 10
-31.84068965517242
- 20
-39.77077747989277
- 10
-31.46620689655173
- 20
-38.90750670241287
- 10
-31.46620689655173
- 20
-38.53753351206434
- 10
-31.34137931034483
- 20
-38.4142091152815
- 10
-31.34137931034483
- 20
-38.16756032171582
- 10
-31.09172413793104
- 20
-37.92091152815014
- 10
-30.96689655172414
- 20
-38.04423592493298
- 10
-30.84206896551724
- 20
-38.78418230563002
- 10
-30.46758620689655
- 20
-39.64745308310993
- 10
-30.46758620689655
- 20
-40.01742627345843
- 10
-30.34275862068965
- 20
-40.14075067024129
- 10
-30.21793103448276
- 20
-40.88069705093834
- 10
-29.84344827586208
- 20
-41.74396782841824
- 10
-29.84344827586208
- 20
-42.11394101876675
- 10
-29.71862068965517
- 20
-42.2372654155496
- 10
-29.59379310344828
- 20
-42.97721179624665
- 10
-29.21931034482759
- 20
-43.84048257372653
- 10
-29.21931034482759
- 20
-44.21045576407505
- 10
-28.9696551724138
- 20
-44.70375335120643
- 10
-28.9696551724138
- 20
-45.07372654155495
- 10
-28.59517241379311
- 20
-45.93699731903485
- 10
-28.47034482758621
- 20
-46.67694369973189
- 10
-28.34551724137931
- 20
-46.80026809651474
+31.389772727272728
  97
-        0
- 75
-     1
- 76
-     1
- 98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
-  0
-HATCH
-  5
-112
-330
-93
-100
-AcDbEntity
-  8
-TB_LOGO_SILVER
- 62
-   250
-420
-  4210752
-100
-AcDbHatch
- 10
-0.0
- 20
-0.0
- 30
-0.0
-210
-0.0
-220
-0.0
-230
-1.0
-  2
-SOLID
- 70
-     1
- 71
-     0
- 91
-        1
+0
  92
-        3
+3
  72
-     0
+0
  73
-     1
+1
  93
-       34
+3
  10
-23.85172413793104
+45.735711479703184
  20
-46.80026809651474
+33.73577272727273
  10
-10.86965517241379
+44.56271147970318
  20
-46.80026809651474
+36.455
  10
-10.86965517241379
+43.39859784333955
  20
-44.70375335120643
- 10
-14.73931034482759
- 20
-44.70375335120643
- 10
-14.86413793103448
- 20
-44.5804289544236
- 10
-14.86413793103448
- 20
-42.2372654155496
- 10
-14.73931034482759
- 20
-42.11394101876675
- 10
-10.86965517241379
- 20
-42.11394101876675
- 10
-10.86965517241379
- 20
-32.24798927613941
- 10
-12.99172413793103
- 20
-32.24798927613941
- 10
-12.99172413793103
- 20
-39.89410187667561
- 10
-13.11655172413793
- 20
-40.01742627345843
- 10
-14.73931034482759
- 20
-40.01742627345843
- 10
-14.86413793103448
- 20
-39.89410187667561
- 10
-14.86413793103448
- 20
-24.47855227882037
- 10
-16.98620689655172
- 20
-24.47855227882037
- 10
-16.98620689655172
- 20
-39.89410187667561
- 10
-17.11103448275862
- 20
-40.01742627345843
- 10
-21.60482758620689
- 20
-40.01742627345843
- 10
-21.72965517241379
- 20
-39.89410187667561
- 10
-21.72965517241379
- 20
-38.29088471849865
- 10
-21.60482758620689
- 20
-38.16756032171582
- 10
-17.61034482758621
- 20
-38.16756032171582
- 10
-21.35517241379311
- 20
-32.24798927613941
- 10
-23.72689655172414
- 20
-32.24798927613941
- 10
-21.35517241379311
- 20
-36.07104557640751
- 10
-21.48000000000001
- 20
-36.19436997319035
- 10
-23.85172413793104
- 20
-36.19436997319035
- 10
-23.85172413793104
- 20
-42.11394101876675
- 10
-17.11103448275862
- 20
-42.11394101876675
- 10
-16.98620689655172
- 20
-42.2372654155496
- 10
-16.98620689655172
- 20
-44.5804289544236
- 10
-17.11103448275862
- 20
-44.70375335120643
- 10
-23.85172413793104
- 20
-44.70375335120643
+33.73577272727273
  97
-        0
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+197
+ 10
+53.10877966152136
+ 20
+31.300909090909094
+ 10
+52.928483674305454
+ 20
+31.304588600852277
+ 10
+52.75193662174864
+ 20
+31.31562713068182
+ 10
+52.579138503850906
+ 20
+31.334024680397725
+ 10
+52.410089320612265
+ 20
+31.359781249999997
+ 10
+52.24478907203273
+ 20
+31.392896839488635
+ 10
+52.083237758112276
+ 20
+31.43337144886364
+ 10
+51.92543537885091
+ 20
+31.481205078125
+ 10
+51.77138193424863
+ 20
+31.53639772727273
+ 10
+51.62163282203272
+ 20
+31.598324573863636
+ 10
+51.47674343993045
+ 20
+31.666360795454548
+ 10
+51.33671378794182
+ 20
+31.740506392045457
+ 10
+51.201543866066814
+ 20
+31.820761363636365
+ 10
+51.07123367430546
+ 20
+31.907125710227277
+ 10
+50.94578321265772
+ 20
+31.999599431818183
+ 10
+50.82519248112364
+ 20
+32.0981825284091
+ 10
+50.70946147970318
+ 20
+32.202875000000006
+ 10
+50.599353880271366
+ 20
+32.31305202414773
+ 10
+50.49563335470318
+ 20
+32.42808877840909
+ 10
+50.39829990299864
+ 20
+32.547985262784096
+ 10
+50.30735352515772
+ 20
+32.67274147727273
+ 10
+50.22279422118046
+ 20
+32.802357421875
+ 10
+50.14462199106681
+ 20
+32.93683309659091
+ 10
+50.07283683481682
+ 20
+33.076168501420455
+ 10
+50.00743875243045
+ 20
+33.22036363636364
+ 10
+49.94912199106682
+ 20
+33.368654829545456
+ 10
+49.898580797884996
+ 20
+33.52027840909091
+ 10
+49.855815172885
+ 20
+33.675234375
+ 10
+49.820825116066814
+ 20
+33.83352272727273
+ 10
+49.79361062743045
+ 20
+33.995143465909095
+ 10
+49.77417170697591
+ 20
+34.16009659090909
+ 10
+49.762508354703186
+ 20
+34.32838210227273
+ 10
+49.75862057061227
+ 20
+34.5
+ 10
+49.762508354703186
+ 20
+34.67161789772727
+ 10
+49.77417170697591
+ 20
+34.83990340909091
+ 10
+49.79361062743045
+ 20
+35.004856534090905
+ 10
+49.820825116066814
+ 20
+35.16647727272728
+ 10
+49.855815172885
+ 20
+35.324765625
+ 10
+49.898580797884996
+ 20
+35.479721590909094
+ 10
+49.94912199106682
+ 20
+35.631345170454544
+ 10
+50.00743875243045
+ 20
+35.779636363636364
+ 10
+50.07290625953273
+ 20
+35.923831498579545
+ 10
+50.144899689930455
+ 20
+36.06316690340909
+ 10
+50.22341904362363
+ 20
+36.197642578125
+ 10
+50.30846432061227
+ 20
+36.32725852272728
+ 10
+50.40003552089636
+ 20
+36.45201473721591
+ 10
+50.498132644475916
+ 20
+36.57191122159091
+ 10
+50.602755691350914
+ 20
+36.68694797585228
+ 10
+50.71390466152136
+ 20
+36.797125
+ 10
+50.83074645839636
+ 20
+36.90181747159091
+ 10
+50.95244798538499
+ 20
+37.00040056818182
+ 10
+51.079009242487274
+ 20
+37.09287428977273
+ 10
+51.21043022970318
+ 20
+37.179238636363635
+ 10
+51.346710947032726
+ 20
+37.259493607954546
+ 10
+51.48785139447591
+ 20
+37.333639204545456
+ 10
+51.633851572032725
+ 20
+37.401675426136364
+ 10
+51.784711479703184
+ 20
+37.46360227272727
+ 10
+51.939806295044086
+ 20
+37.518794921875
+ 10
+52.098511195612275
+ 20
+37.56662855113637
+ 10
+52.26082618140773
+ 20
+37.607103160511365
+ 10
+52.426751252430456
+ 20
+37.64021875
+ 10
+52.596286408680456
+ 20
+37.665975319602275
+ 10
+52.769431650157735
+ 20
+37.68437286931818
+ 10
+52.94618697686228
+ 20
+37.69541139914773
+ 10
+53.126552388794096
+ 20
+37.69909090909091
+ 10
+53.32184411464637
+ 20
+37.695064275568186
+ 10
+53.512276110384995
+ 20
+37.682984375000004
+ 10
+53.69784837601
+ 20
+37.66285120738637
+ 10
+53.87856091152137
+ 20
+37.63466477272728
+ 10
+54.05441371691909
+ 20
+37.59842507102273
+ 10
+54.22540679220318
+ 20
+37.55413210227273
+ 10
+54.39154013737364
+ 20
+37.50178586647728
+ 10
+54.55281375243045
+ 20
+37.44138636363637
+ 10
+54.70853339021455
+ 20
+37.37321129261363
+ 10
+54.858004803566814
+ 20
+37.297538352272724
+ 10
+55.00122799248727
+ 20
+37.21436754261364
+ 10
+55.1382029569759
+ 20
+37.12369886363636
+ 10
+55.268929697032725
+ 20
+37.02553231534091
+ 10
+55.393408212657725
+ 20
+36.91986789772727
+ 10
+55.51163850385091
+ 20
+36.806705610795454
+ 10
+55.623620570612275
+ 20
+36.68604545454546
+ 10
+54.894938752430456
+ 20
+35.975136363636366
+ 10
+54.802951003850914
+ 20
+36.063236328125
+ 10
+54.709158212657734
+ 20
+36.145365767045455
+ 10
+54.61356037885091
+ 20
+36.22152468039773
+ 10
+54.51615750243045
+ 20
+36.29171306818182
+ 10
+54.41694958339637
+ 20
+36.35593093039773
+ 10
+54.315936621748634
+ 20
+36.41417826704546
+ 10
+54.21311861748728
+ 20
+36.466455078125
+ 10
+54.10849557061228
+ 20
+36.512761363636365
+ 10
+54.001650932828184
+ 20
+36.55337482244318
+ 10
+53.89216815583954
+ 20
+36.588573153409094
+ 10
+53.780047239646365
+ 20
+36.61835635653409
+ 10
+53.665288184248645
+ 20
+36.64272443181818
+ 10
+53.54789098964637
+ 20
+36.66167737926136
+ 10
+53.42785565583955
+ 20
+36.67521519886364
+ 10
+53.30518218282818
+ 20
+36.683337890625
+ 10
+53.17987057061227
+ 20
+36.68604545454546
+ 10
+53.05879386606682
+ 20
+36.68354616477273
+ 10
+52.93993875243046
+ 20
+36.67604829545455
+ 10
+52.82330522970318
+ 20
+36.66355184659091
+ 10
+52.708893297885
+ 20
+36.64605681818182
+ 10
+52.59670295697592
+ 20
+36.623563210227275
+ 10
+52.48673420697591
+ 20
+36.59607102272727
+ 10
+52.37898704788501
+ 20
+36.56358025568182
+ 10
+52.27346147970319
+ 20
+36.52609090909091
+ 10
+52.170851749589545
+ 20
+36.48401953125
+ 10
+52.07185210470319
+ 20
+36.437782670454546
+ 10
+51.976462545044086
+ 20
+36.387380326704545
+ 10
+51.88468307061227
+ 20
+36.3328125
+ 10
+51.796513681407724
+ 20
+36.27407919034091
+ 10
+51.71195437743045
+ 20
+36.211180397727276
+ 10
+51.63100515868045
+ 20
+36.14411612215909
+ 10
+51.553666025157725
+ 20
+36.072886363636364
+ 10
+51.48028410044182
+ 20
+35.997907670454545
+ 10
+51.41120650811227
+ 20
+35.919596590909094
+ 10
+51.3464332481691
+ 20
+35.837953125
+ 10
+51.285964320612266
+ 20
+35.75297727272727
+ 10
+51.229799725441815
+ 20
+35.664669034090906
+ 10
+51.177939462657726
+ 20
+35.57302840909091
+ 10
+51.13038353226
+ 20
+35.478055397727275
+ 10
+51.08713193424863
+ 20
+35.37975
+ 10
+51.04860121691908
+ 20
+35.278528764204545
+ 10
+51.01520792856682
+ 20
+35.174808238636366
+ 10
+50.98695206919182
+ 20
+35.06858842329545
+ 10
+50.963833638794085
+ 20
+34.959869318181816
+ 10
+50.94585263737363
+ 20
+34.84865092329545
+ 10
+50.933009064930445
+ 20
+34.734933238636366
+ 10
+50.92530292146455
+ 20
+34.618716264204544
+ 10
+50.9227342069759
+ 20
+34.5
+ 10
+50.92530292146455
+ 20
+34.38336647727273
+ 10
+50.933009064930445
+ 20
+34.26895454545455
+ 10
+50.94585263737363
+ 20
+34.15676420454545
+ 10
+50.963833638794085
+ 20
+34.04679545454546
+ 10
+50.98695206919182
+ 20
+33.93904829545455
+ 10
+51.01520792856682
+ 20
+33.83352272727273
+ 10
+51.04860121691908
+ 20
+33.73021875
+ 10
+51.08713193424863
+ 20
+33.62913636363636
+ 10
+51.13038353226
+ 20
+33.53076154119318
+ 10
+51.177939462657726
+ 20
+33.43558025568181
+ 10
+51.229799725441815
+ 20
+33.34359250710227
+ 10
+51.28596432061227
+ 20
+33.25479829545455
+ 10
+51.346433248169085
+ 20
+33.169197620738636
+ 10
+51.41120650811227
+ 20
+33.08679048295455
+ 10
+51.48028410044182
+ 20
+33.00757688210227
+ 10
+51.553666025157725
+ 20
+32.93155681818182
+ 10
+51.63086630924864
+ 20
+32.85928568892046
+ 10
+51.71139897970318
+ 20
+32.79131889204545
+ 10
+51.79526403652137
+ 20
+32.72765642755682
+ 10
+51.88246147970319
+ 20
+32.66829829545455
+ 10
+51.97299130924864
+ 20
+32.61324449573864
+ 10
+52.06685352515773
+ 20
+32.56249502840909
+ 10
+52.16404812743046
+ 20
+32.51604989346591
+ 10
+52.26457511606682
+ 20
+32.47390909090909
+ 10
+52.36815679220318
+ 20
+32.43641974431819
+ 10
+52.474515456975915
+ 20
+32.40392897727273
+ 10
+52.583651110385006
+ 20
+32.376436789772725
+ 10
+52.695563752430466
+ 20
+32.35394318181818
+ 10
+52.81025338311228
+ 20
+32.336448153409094
+ 10
+52.92772000243046
+ 20
+32.32395170454546
+ 10
+53.047963610385004
+ 20
+32.31645383522727
+ 10
+53.170984206975916
+ 20
+32.31395454545455
+ 10
+53.28609038595319
+ 20
+32.31631498579546
+ 10
+53.400363468339556
+ 20
+32.32339630681818
+ 10
+53.513803454135
+ 20
+32.33519850852273
+ 10
+53.62641034333954
+ 20
+32.351721590909094
+ 10
+53.73818413595318
+ 20
+32.372965553977274
+ 10
+53.84912483197591
+ 20
+32.39893039772728
+ 10
+53.959232431407735
+ 20
+32.42961612215909
+ 10
+54.06850693424864
+ 20
+32.46502272727273
+ 10
+54.11724308481682
+ 20
+32.481268110795455
+ 10
+54.16570153652137
+ 20
+32.49890198863637
+ 10
+54.213882289362274
+ 20
+32.517924360795455
+ 10
+54.26178534333955
+ 20
+32.538335227272725
+ 10
+54.30941069845318
+ 20
+32.56013458806818
+ 10
+54.35675835470318
+ 20
+32.58332244318182
+ 10
+54.403828312089544
+ 20
+32.60789879261364
+ 10
+54.45062057061227
+ 20
+32.633863636363635
+ 10
+54.45062057061227
+ 20
+34.57109090909091
+ 10
+55.543643297885
+ 20
+34.57109090909091
+ 10
+55.543643297885
+ 20
+32.091795454545455
+ 10
+55.41902593282818
+ 20
+31.997030717329544
+ 10
+55.289548837657726
+ 20
+31.90823650568182
+ 10
+55.15521201237364
+ 20
+31.825412819602274
+ 10
+55.01601545697591
+ 20
+31.74855965909091
+ 10
+54.871959171464546
+ 20
+31.67767702414773
+ 10
+54.723043155839555
+ 20
+31.61276491477273
+ 10
+54.56926741010091
+ 20
+31.55382333096591
+ 10
+54.41063193424864
+ 20
+31.500852272727272
+ 10
+54.24935831919181
+ 20
+31.453990589488637
+ 10
+54.08766815583955
+ 20
+31.41337713068182
+ 10
+53.925561444191814
+ 20
+31.37901189630682
+ 10
+53.76303818424864
+ 20
+31.35089488636364
+ 10
+53.60009837601
+ 20
+31.329026100852275
+ 10
+53.43674201947591
+ 20
+31.31340553977273
+ 10
+53.27296911464636
+ 20
+31.304033203125
+ 10
+53.10877966152136
+ 20
+31.300909090909094
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+10
+ 10
+58.526847843339546
+ 20
+31.389772727272728
+ 10
+58.526847843339546
+ 20
+37.61022727272727
+ 10
+59.47768875243045
+ 20
+37.61022727272727
+ 10
+62.90782511606682
+ 20
+33.39809090909091
+ 10
+62.90782511606682
+ 20
+37.61022727272727
+ 10
+64.05416602515771
+ 20
+37.61022727272727
+ 10
+64.05416602515771
+ 20
+31.389772727272728
+ 10
+63.10332511606681
+ 20
+31.389772727272728
+ 10
+59.673188752430455
+ 20
+35.60190909090909
+ 10
+59.673188752430455
+ 20
+31.389772727272728
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+8
+ 10
+66.30868875243044
+ 20
+31.389772727272728
+ 10
+69.107893297885
+ 20
+37.61022727272727
+ 10
+70.24534784333954
+ 20
+37.61022727272727
+ 10
+73.05343875243045
+ 20
+31.389772727272728
+ 10
+71.844893297885
+ 20
+31.389772727272728
+ 10
+71.22284784333954
+ 20
+32.82936363636364
+ 10
+68.11262057061226
+ 20
+32.82936363636364
+ 10
+67.49946147970317
+ 20
+31.389772727272728
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+3
+ 10
+70.8407342069759
+ 20
+33.73577272727273
+ 10
+69.66773420697591
+ 20
+36.455
+ 10
+68.50362057061227
+ 20
+33.73577272727273
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+56
+ 10
+75.30796147970318
+ 20
+31.389772727272728
+ 10
+75.30796147970318
+ 20
+37.61022727272727
+ 10
+77.85834784333953
+ 20
+37.61022727272727
+ 10
+78.16097017998726
+ 20
+37.60106321022727
+ 10
+78.44679173538499
+ 20
+37.57357102272727
+ 10
+78.71581250953273
+ 20
+37.527750710227274
+ 10
+78.96803250243045
+ 20
+37.46360227272727
+ 10
+79.20345171407817
+ 20
+37.38112571022727
+ 10
+79.4220701444759
+ 20
+37.28032102272727
+ 10
+79.62388779362362
+ 20
+37.16118821022727
+ 10
+79.80890466152135
+ 20
+37.02372727272727
+ 10
+79.97448260896454
+ 20
+36.87002095170455
+ 10
+80.11798349674862
+ 20
+36.702151988636366
+ 10
+80.23940732487364
+ 20
+36.52012038352272
+ 10
+80.33875409333955
+ 20
+36.32392613636364
+ 10
+80.41602380214636
+ 20
+36.11356924715909
+ 10
+80.47121645129408
+ 20
+35.88904971590909
+ 10
+80.50433204078273
+ 20
+35.65036754261364
+ 10
+80.51537057061226
+ 20
+35.39752272727273
+ 10
+80.51037199106682
+ 20
+35.22944549005682
+ 10
+80.49537625243046
+ 20
+35.067338778409095
+ 10
+80.47038335470317
+ 20
+34.911202592329545
+ 10
+80.43539329788499
+ 20
+34.76103693181818
+ 10
+80.39040608197591
+ 20
+34.616841796875
+ 10
+80.33542170697591
+ 20
+34.4786171875
+ 10
+80.270440172885
+ 20
+34.346363103693186
+ 10
+80.19546147970318
+ 20
+34.220079545454546
+ 10
+80.11131872402136
+ 20
+34.10046075994318
+ 10
+80.01884500243045
+ 20
+33.988200994318184
+ 10
+79.91804031493045
+ 20
+33.883300248579545
+ 10
+79.80890466152137
+ 20
+33.78575852272728
+ 10
+79.69143804220317
+ 20
+33.69557581676136
+ 10
+79.5656404569759
+ 20
+33.61275213068182
+ 10
+79.43151190583954
+ 20
+33.537287464488635
+ 10
+79.28905238879409
+ 20
+33.469181818181816
+ 10
+79.2778055848168
+ 20
+33.46265589488637
+ 10
+79.2662810819759
+ 20
+33.456407670454546
+ 10
+79.25447888027135
+ 20
+33.450437144886365
+ 10
+79.24239897970318
+ 20
+33.44474431818182
+ 10
+79.23004138027136
+ 20
+33.439329190340914
+ 10
+79.2174060819759
+ 20
+33.434191761363635
+ 10
+79.20449308481682
+ 20
+33.42933203125
+ 10
+79.19130238879409
+ 20
+33.42475
+ 10
+80.62200693424863
+ 20
+31.389772727272728
+ 10
+79.37791602515772
+ 20
+31.389772727272728
+ 10
+78.10716602515772
+ 20
+33.21147727272727
+ 10
+78.07814649390772
+ 20
+33.209394531250005
+ 10
+78.04884926379408
+ 20
+33.207589488636366
+ 10
+78.01927433481681
+ 20
+33.20606214488637
+ 10
+77.9894217069759
+ 20
+33.2048125
+ 10
+77.95929138027137
+ 20
+33.20384055397727
+ 10
+77.92888335470317
+ 20
+33.203146306818184
+ 10
+77.89819763027135
+ 20
+33.20272975852273
+ 10
+77.8672342069759
+ 20
+33.20259090909091
+ 10
+76.46318875243044
+ 20
+33.20259090909091
+ 10
+76.46318875243044
+ 20
+31.389772727272728
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+35
+ 10
+76.46318875243044
+ 20
+34.153431818181815
+ 10
+77.81391602515772
+ 20
+34.153431818181815
+ 10
+77.99907174248726
+ 20
+34.15856924715909
+ 10
+78.17242525811227
+ 20
+34.17398153409091
+ 10
+78.33397657203273
+ 20
+34.199668678977275
+ 10
+78.48372568424864
+ 20
+34.23563068181818
+ 10
+78.62167259475999
+ 20
+34.28186754261364
+ 10
+78.74781730356682
+ 20
+34.338379261363634
+ 10
+78.86215981066908
+ 20
+34.405165838068186
+ 10
+78.96470011606682
+ 20
+34.48222727272727
+ 10
+79.05529937032817
+ 20
+34.56845276988636
+ 10
+79.13381872402137
+ 20
+34.66273153409091
+ 10
+79.20025817714637
+ 20
+34.76506356534091
+ 10
+79.25461772970318
+ 20
+34.875448863636365
+ 10
+79.2968973816918
+ 20
+34.993887428977274
+ 10
+79.32709713311226
+ 20
+35.12037926136364
+ 10
+79.34521698396453
+ 20
+35.25492436079546
+ 10
+79.35125693424862
+ 20
+35.39752272727273
+ 10
+79.34521698396453
+ 20
+35.542064985795456
+ 10
+79.32709713311226
+ 20
+35.67799857954545
+ 10
+79.2968973816918
+ 20
+35.80532350852273
+ 10
+79.25461772970317
+ 20
+35.92403977272727
+ 10
+79.20025817714637
+ 20
+36.03414737215909
+ 10
+79.13381872402135
+ 20
+36.13564630681818
+ 10
+79.05529937032817
+ 20
+36.22853657670455
+ 10
+78.96470011606682
+ 20
+36.31281818181818
+ 10
+78.86215981066908
+ 20
+36.387796875
+ 10
+78.7478173035668
+ 20
+36.45277840909091
+ 10
+78.62167259475999
+ 20
+36.50776278409091
+ 10
+78.48372568424863
+ 20
+36.55275
+ 10
+78.33397657203273
+ 20
+36.587740056818184
+ 10
+78.17242525811227
+ 20
+36.61273295454546
+ 10
+77.99907174248726
+ 20
+36.62772869318182
+ 10
+77.81391602515772
+ 20
+36.63272727272727
+ 10
+76.46318875243044
+ 20
+36.63272727272727
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+8
+ 10
+82.38777966152135
+ 20
+31.389772727272728
+ 10
+85.1869842069759
+ 20
+37.61022727272727
+ 10
+86.32443875243044
+ 20
+37.61022727272727
+ 10
+89.13252966152136
+ 20
+31.389772727272728
+ 10
+87.9239842069759
+ 20
+31.389772727272728
+ 10
+87.30193875243044
+ 20
+32.82936363636364
+ 10
+84.19171147970317
+ 20
+32.82936363636364
+ 10
+83.57855238879408
+ 20
+31.389772727272728
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+3
+ 10
+86.9198251160668
+ 20
+33.73577272727273
+ 10
+85.74682511606682
+ 20
+36.455
+ 10
+84.58271147970318
+ 20
+33.73577272727273
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+75
+ 10
+91.38705238879409
+ 20
+31.389772727272728
+ 10
+91.38705238879409
+ 20
+37.61022727272727
+ 10
+94.30177966152137
+ 20
+37.61022727272727
+ 10
+94.57336915015773
+ 20
+37.60335422585227
+ 10
+94.8282967069759
+ 20
+37.58273508522727
+ 10
+95.0665623319759
+ 20
+37.548369850852275
+ 10
+95.28816602515774
+ 20
+37.50025852272727
+ 10
+95.49310778652138
+ 20
+37.438401100852275
+ 10
+95.68138761606683
+ 20
+37.36279758522727
+ 10
+95.8530055137941
+ 20
+37.27344797585228
+ 10
+96.00796147970318
+ 20
+37.17035227272727
+ 10
+96.14542241720319
+ 20
+37.055732066761365
+ 10
+96.26455522970319
+ 20
+36.93180894886364
+ 10
+96.3653599172032
+ 20
+36.79858291903409
+ 10
+96.44783647970318
+ 20
+36.65605397727273
+ 10
+96.5119849172032
+ 20
+36.504222123579545
+ 10
+96.55780522970318
+ 20
+36.343087357954545
+ 10
+96.58529741720318
+ 20
+36.172649680397726
+ 10
+96.59446147970318
+ 20
+35.992909090909095
+ 10
+96.5908513944759
+ 20
+35.87086044034091
+ 10
+96.5800211387941
+ 20
+35.75353267045455
+ 10
+96.56197071265773
+ 20
+35.64092578125
+ 10
+96.53670011606683
+ 20
+35.53303977272727
+ 10
+96.50420934902137
+ 20
+35.42987464488636
+ 10
+96.46449841152135
+ 20
+35.331430397727274
+ 10
+96.41756730356681
+ 20
+35.23770703125
+ 10
+96.36341602515772
+ 20
+35.14870454545455
+ 10
+96.30579351095317
+ 20
+35.06664453125
+ 10
+96.24400551379408
+ 20
+34.98930539772728
+ 10
+96.17805203368044
+ 20
+34.91668714488637
+ 10
+96.10793307061228
+ 20
+34.84878977272727
+ 10
+96.03364862458955
+ 20
+34.78561328125
+ 10
+95.95519869561227
+ 20
+34.727157670454545
+ 10
+95.87258328368046
+ 20
+34.67342294034091
+ 10
+95.7858023887941
+ 20
+34.62440909090909
+ 10
+95.81454422118047
+ 20
+34.61538387784091
+ 10
+95.84300835470317
+ 20
+34.60608096590909
+ 10
+95.87119478936228
+ 20
+34.59650035511364
+ 10
+95.89910352515773
+ 20
+34.586642045454546
+ 10
+95.92673456208956
+ 20
+34.57650603693182
+ 10
+95.95408790015773
+ 20
+34.566092329545455
+ 10
+95.98116353936229
+ 20
+34.55540092329546
+ 10
+96.00796147970318
+ 20
+34.54443181818182
+ 10
+96.10966868851
+ 20
+34.492918678977276
+ 10
+96.2059607694759
+ 20
+34.43612926136363
+ 10
+96.2968377226009
+ 20
+34.37406356534091
+ 10
+96.382299547885
+ 20
+34.30672159090909
+ 10
+96.46234624532818
+ 20
+34.23410333806818
+ 10
+96.53697781493047
+ 20
+34.156208806818185
+ 10
+96.60619425669182
+ 20
+34.07303799715909
+ 10
+96.66999557061227
+ 20
+33.98459090909091
+ 10
+96.72727096123728
+ 20
+33.89072869318182
+ 10
+96.77690963311227
+ 20
+33.791312500000004
+ 10
+96.81891158623728
+ 20
+33.686342329545454
+ 10
+96.85327682061228
+ 20
+33.575818181818185
+ 10
+96.88000533623726
+ 20
+33.459740056818184
+ 10
+96.89909713311228
+ 20
+33.33810795454546
+ 10
+96.91055221123729
+ 20
+33.210921875
+ 10
+96.91437057061228
+ 20
+33.07818181818182
+ 10
+96.90478995981684
+ 20
+32.883792613636366
+ 10
+96.87604812743045
+ 20
+32.700511363636366
+ 10
+96.82814507345317
+ 20
+32.528338068181824
+ 10
+96.761080797885
+ 20
+32.36727272727273
+ 10
+96.67485530072591
+ 20
+32.217315340909096
+ 10
+96.5694685819759
+ 20
+32.07846590909091
+ 10
+96.444920641635
+ 20
+31.950724431818188
+ 10
+96.30121147970318
+ 20
+31.83409090909091
+ 10
+96.13861879504411
+ 20
+31.729953835227278
+ 10
+95.95742028652137
+ 20
+31.639701704545455
+ 10
+95.757615954135
+ 20
+31.56333451704546
+ 10
+95.539205797885
+ 20
+31.50085227272728
+ 10
+95.30218981777138
+ 20
+31.45225497159091
+ 10
+95.04656801379409
+ 20
+31.417542613636364
+ 10
+94.7723403859532
+ 20
+31.39671519886364
+ 10
+94.47950693424865
+ 20
+31.389772727272728
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+35
+ 10
+92.54227966152136
+ 20
+32.29618181818182
+ 10
+94.40841602515773
+ 20
+32.29618181818182
+ 10
+94.56587128083954
+ 20
+32.29951420454545
+ 10
+94.71388477515772
+ 20
+32.30951136363636
+ 10
+94.85245650811227
+ 20
+32.326173295454545
+ 10
+94.98158647970318
+ 20
+32.3495
+ 10
+95.10127468993043
+ 20
+32.37949147727273
+ 10
+95.21152113879407
+ 20
+32.41614772727273
+ 10
+95.31232582629409
+ 20
+32.45946875
+ 10
+95.40368875243044
+ 20
+32.509454545454545
+ 10
+95.48491567004409
+ 20
+32.56679936079546
+ 10
+95.55531233197588
+ 20
+32.632197443181816
+ 10
+95.6148787382259
+ 20
+32.70564879261364
+ 10
+95.66361488879409
+ 20
+32.787153409090905
+ 10
+95.70152078368044
+ 20
+32.876711292613635
+ 10
+95.72859642288498
+ 20
+32.97432244318182
+ 10
+95.7448418064077
+ 20
+33.07998686079546
+ 10
+95.75025693424863
+ 20
+33.193704545454544
+ 10
+95.74484180640773
+ 20
+33.305408913352274
+ 10
+95.72859642288499
+ 20
+33.409476562500004
+ 10
+95.70152078368044
+ 20
+33.50590749289773
+ 10
+95.66361488879407
+ 20
+33.59470170454546
+ 10
+95.6148787382259
+ 20
+33.67585919744319
+ 10
+95.55531233197588
+ 20
+33.74937997159091
+ 10
+95.48491567004409
+ 20
+33.81526402698864
+ 10
+95.40368875243044
+ 20
+33.87351136363637
+ 10
+95.31232582629407
+ 20
+33.92453852982955
+ 10
+95.21152113879408
+ 20
+33.96876207386364
+ 10
+95.10127468993043
+ 20
+34.00618199573864
+ 10
+94.98158647970318
+ 20
+34.036798295454545
+ 10
+94.85245650811227
+ 20
+34.060610973011364
+ 10
+94.71388477515772
+ 20
+34.07762002840909
+ 10
+94.56587128083954
+ 20
+34.08782546164773
+ 10
+94.40841602515773
+ 20
+34.091227272727274
+ 10
+92.54227966152136
+ 20
+34.091227272727274
+ 97
+0
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+35
+ 10
+92.54227966152136
+ 20
+34.98875
+ 10
+94.17737057061227
+ 20
+34.98875
+ 10
+94.32406499532819
+ 20
+34.99208238636364
+ 10
+94.46201190583955
+ 20
+35.00207954545455
+ 10
+94.59121130214638
+ 20
+35.01874147727273
+ 10
+94.71166318424865
+ 20
+35.04206818181818
+ 10
+94.82336755214637
+ 20
+35.07205965909091
+ 10
+94.92632440583955
+ 20
+35.10871590909091
+ 10
+95.02053374532818
+ 20
+35.15203693181818
+ 10
+95.10599557061228
+ 20
+35.20202272727273
+ 10
+95.18201563453272
+ 20
+35.25867329545455
+ 10
+95.24789968993045
+ 20
+35.321988636363635
+ 10
+95.30364773680546
+ 20
+35.391968750000004
+ 10
+95.34925977515773
+ 20
+35.468613636363635
+ 10
+95.38473580498727
+ 20
+35.55192329545454
+ 10
+95.41007582629409
+ 20
+35.64189772727273
+ 10
+95.42527983907819
+ 20
+35.73853693181818
+ 10
+95.43034784333955
+ 20
+35.841840909090905
+ 10
+95.42527983907819
+ 20
+35.94722762784091
+ 10
+95.41007582629409
+ 20
+36.045671875
+ 10
+95.38473580498727
+ 20
+36.13717365056818
+ 10
+95.34925977515773
+ 20
+36.22173295454546
+ 10
+95.30364773680546
+ 20
+36.29934978693182
+ 10
+95.24789968993045
+ 20
+36.37002414772728
+ 10
+95.18201563453272
+ 20
+36.43375603693182
+ 10
+95.10599557061228
+ 20
+36.490545454545455
+ 10
+95.02053374532818
+ 20
+36.54053125
+ 10
+94.92632440583955
+ 20
+36.58385227272727
+ 10
+94.82336755214637
+ 20
+36.62050852272728
+ 10
+94.71166318424865
+ 20
+36.6505
+ 10
+94.59121130214638
+ 20
+36.673826704545455
+ 10
+94.46201190583955
+ 20
+36.69048863636364
+ 10
+94.32406499532817
+ 20
+36.70048579545455
+ 10
+94.17737057061227
+ 20
+36.703818181818185
+ 10
+92.54227966152136
+ 20
+36.703818181818185
+ 97
+0
  75
-     1
+1
  76
-     1
+1
  98
-        0
-450
-        0
-451
-        0
-460
-0.0
-461
-0.0
-452
-        0
-462
-0.0
-453
-        0
-470
-
+0
   0
 TEXT
   5
-113
+17C
 330
-93
+169
 100
 AcDbEntity
   8
-TB_LOGO_SILVER
- 62
-   251
+TB_TEXT
 420
-  5921370
+866341
 100
 AcDbText
  10
-53.0
+8.0
  20
-11.1
+15.5
  30
 0.0
  40
-6.082499999999999
+3.0
   1
-Laundry Projects
+MAGNARAB Equipment Trading L.L.C.
   7
-TB_PLAIN
-100
-AcDbText
-  0
-LINE
-  5
-114
-330
-93
-100
-AcDbEntity
-  8
-TB_ACCENT
- 62
-   127
-420
-  3441771
-370
-    13
-100
-AcDbLine
- 10
-52.0
- 20
-23.2
- 30
-0.0
+MAG_TB_BOLD
  11
-152.5681856070941
+8.0
  21
-23.2
+15.5
  31
 0.0
-  0
-LINE
-  5
-115
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-198.0
- 20
-0.0
- 30
-0.0
- 11
-198.0
- 21
-55.0
- 31
-0.0
-  0
-LINE
-  5
-116
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-198.0
- 20
-25.0
- 30
-0.0
- 11
-811.0
- 21
-25.0
- 31
-0.0
-  0
-LINE
-  5
-117
-330
-93
-100
-AcDbEntity
-  8
-TB_ACCENT
- 62
-   117
-420
-  3570275
-370
-    25
-100
-AcDbLine
- 10
-198.0
- 20
-55.0
- 30
-0.0
- 11
-811.0
- 21
-55.0
- 31
-0.0
-  0
-LINE
-  5
-118
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-198.0
- 20
-0.0
- 30
-0.0
- 11
-811.0
- 21
-0.0
- 31
-0.0
-  0
-LINE
-  5
-119
-330
-93
-100
-AcDbEntity
-  8
-TB_ACCENT
- 62
-   117
-420
-  3570275
-370
-    25
-100
-AcDbLine
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 11
-0.0
- 21
-55.0
- 31
-0.0
-  0
-LINE
-  5
-11A
-330
-93
-100
-AcDbEntity
-  8
-TB_ACCENT
- 62
-   117
-420
-  3570275
-370
-    25
-100
-AcDbLine
- 10
-811.0
- 20
-0.0
- 30
-0.0
- 11
-811.0
- 21
-55.0
- 31
-0.0
-  0
-LINE
-  5
-11B
-330
-93
-100
-AcDbEntity
-  8
-TB_ACCENT
- 62
-   117
-420
-  3570275
-370
-    25
-100
-AcDbLine
- 10
-0.0
- 20
-55.0
- 30
-0.0
- 11
-811.0
- 21
-55.0
- 31
-0.0
-  0
-LINE
-  5
-11C
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 11
-811.0
- 21
-0.0
- 31
-0.0
-  0
-TEXT
-  5
-11D
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-205.5
- 20
-50.35
- 30
-0.0
- 40
-3.1
-  1
-Project
-100
-AcDbText
-  0
-LINE
-  5
-11E
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-415.0
- 20
-25.0
- 30
-0.0
- 11
-415.0
- 21
-55.0
- 31
-0.0
-  0
-TEXT
-  5
-11F
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-422.4999999999999
- 20
-50.35
- 30
-0.0
- 40
-3.1
-  1
-Client
-100
-AcDbText
-  0
-LINE
-  5
-120
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-560.0
- 20
-25.0
- 30
-0.0
- 11
-560.0
- 21
-55.0
- 31
-0.0
-  0
-TEXT
-  5
-121
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-567.4999999999999
- 20
-50.35
- 30
-0.0
- 40
-3.1
-  1
-Drawing title
 100
 AcDbText
   0
 TEXT
   5
-122
+17D
 330
-93
+169
 100
 AcDbEntity
   8
 TB_TEXT
- 62
-   129
 420
-  4278854
+7042928
 100
 AcDbText
  10
-202.5
+8.0
  20
-20.5
+10.5
  30
 0.0
  40
-2.9
+2.6
   1
-Drawing no.
-100
-AcDbText
-  0
-LINE
-  5
-123
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-323.0
- 20
-0.0
- 30
-0.0
- 11
-323.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-124
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-327.5
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Rev.
-100
-AcDbText
-  0
-LINE
-  5
-125
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-364.0
- 20
-0.0
- 30
-0.0
- 11
-364.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-126
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-368.5
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Scale
-100
-AcDbText
-  0
-LINE
-  5
-127
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-417.0
- 20
-0.0
- 30
-0.0
- 11
-417.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-128
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-421.4999999999999
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Date
-100
-AcDbText
-  0
-LINE
-  5
-129
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-471.0
- 20
-0.0
- 30
-0.0
- 11
-471.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-12A
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-475.4999999999999
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Drawn by
-100
-AcDbText
-  0
-LINE
-  5
-12B
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-536.0
- 20
-0.0
- 30
-0.0
- 11
-536.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-12C
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-540.5
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Checked by
-100
-AcDbText
-  0
-LINE
-  5
-12D
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-608.0
- 20
-0.0
- 30
-0.0
- 11
-608.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-12E
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-612.5
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Approved by
-100
-AcDbText
-  0
-LINE
-  5
-12F
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-684.0
- 20
-0.0
- 30
-0.0
- 11
-684.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-130
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-688.4999999999999
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Sheet
-100
-AcDbText
-  0
-LINE
-  5
-131
-330
-93
-100
-AcDbEntity
-  8
-TB_RULES
- 62
-   253
-420
- 10662314
-370
-    20
-100
-AcDbLine
- 10
-745.0
- 20
-0.0
- 30
-0.0
- 11
-745.0
- 21
-25.0
- 31
-0.0
-  0
-TEXT
-  5
-132
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   129
-420
-  4278854
-100
-AcDbText
- 10
-749.5
- 20
-20.5
- 30
-0.0
- 40
-2.9
-  1
-Status
-100
-AcDbText
-  0
-SOLID
-  5
-133
-330
-93
-100
-AcDbEntity
-  8
-TB_LOGO_GREEN
- 62
-   124
-420
-  2071165
-100
-AcDbTrace
- 10
-6.994874999999999
- 20
-4.865999999999999
- 30
-0.0
- 11
-8.738524999999999
- 21
-4.865999999999999
- 31
-0.0
- 12
-6.994874999999999
- 22
-50.383375
- 32
-0.0
- 13
-8.738524999999999
- 23
-50.383375
- 33
-0.0
-  0
-SOLID
-  5
-134
-330
-93
-100
-AcDbEntity
-  8
-TB_LOGO_GREEN
- 62
-   124
-420
-  2071165
-100
-AcDbTrace
- 10
-41.1988
- 20
-4.865999999999999
- 30
-0.0
- 11
-42.94244999999999
- 21
-4.865999999999999
- 31
-0.0
- 12
-41.1988
- 22
-50.383375
- 32
-0.0
- 13
-42.94244999999999
- 23
-50.383375
- 33
-0.0
-  0
-SOLID
-  5
-135
-330
-93
-100
-AcDbEntity
-  8
-TB_LOGO_GREEN
- 62
-   124
-420
-  2071165
-100
-AcDbTrace
- 10
-8.738524999999999
- 20
-4.865999999999999
- 30
-0.0
- 11
-41.1988
- 21
-4.865999999999999
- 31
-0.0
- 12
-8.738524999999999
- 22
-6.467724999999999
- 32
-0.0
- 13
-41.1988
- 23
-6.467724999999999
- 33
-0.0
-  0
-SOLID
-  5
-136
-330
-93
-100
-AcDbEntity
-  8
-TB_LOGO_GREEN
- 62
-   124
-420
-  2071165
-100
-AcDbTrace
- 10
-8.738524999999999
- 20
-48.65999999999999
- 30
-0.0
- 11
-41.1988
- 21
-48.65999999999999
- 31
-0.0
- 12
-8.738524999999999
- 22
-50.383375
- 32
-0.0
- 13
-41.1988
- 23
-50.383375
- 33
-0.0
-  0
-TEXT
-  5
-137
-330
-93
-100
-AcDbEntity
-  8
-TB_TEXT
- 62
-   250
-420
-  2631720
-100
-AcDbText
- 10
-52.99884999999999
- 20
-29.6015
- 30
-0.0
- 40
-12.5705
-  1
-MAGNARAB
+Al Qusais Industrial Area 3, Dubai
   7
-TB_PLAIN
+MAG_TB
+ 11
+8.0
+ 21
+10.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+17E
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+8.0
+ 20
+5.5
+ 30
+0.0
+ 40
+2.6
+  1
++971 50 100 1175  ·  www.magnarab.com
+  7
+MAG_TB
+ 11
+8.0
+ 21
+5.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+17F
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+175.0
+ 20
+45.0
+ 30
+0.0
+ 40
+2.8
+  1
+DRAWING TITLE
+  7
+MAG_TB_BOLD
+ 11
+175.0
+ 21
+45.0
+ 31
+0.0
 100
 AcDbText
   0
 ATTDEF
   5
-138
+180
 330
-93
+169
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-749.5
+175.0
  20
-5.7
+34.5
  30
 0.0
  40
-4.2
+6.2
   1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Status
-  2
-STATUS
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-139
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-688.4999999999999
- 20
-5.7
- 30
+Drawing Title
+  7
+MAG_TB_BOLD
+ 11
+175.0
+ 21
+34.5
+ 31
 0.0
- 40
-4.2
-  1
-
 100
 AcDbAttributeDefinition
-280
-     0
   3
-Sheet
-  2
-SHEET
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-13A
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-612.5
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
 
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Approved by
-  2
-APPROVED_BY
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-13B
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-540.5
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Checked by
-  2
-CHECKED_BY
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-13C
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-475.4999999999999
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Drawn by
-  2
-DRAWN_BY
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-13D
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-421.4999999999999
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Date
-  2
-DATE
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-13E
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-368.5
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Scale
-  2
-SCALE
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-13F
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-327.5
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Rev.
-  2
-REVISION
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-140
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-202.5
- 20
-5.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Drawing no.
-  2
-DRAWING_NO
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-141
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-567.4999999999999
- 20
-31.3
- 30
-0.0
- 40
-4.799999999999999
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Drawing title
   2
 DRAWING_TITLE
  70
-     0
-280
-     0
+0
+  0
+TEXT
+  5
+181
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+175.0
+ 20
+16.5
+ 30
+0.0
+ 40
+2.8
+  1
+PROJECT
+  7
+MAG_TB_BOLD
+ 11
+175.0
+ 21
+16.5
+ 31
+0.0
+100
+AcDbText
   0
 ATTDEF
   5
-142
+182
 330
-93
+169
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-422.4999999999999
+175.0
  20
-31.3
+8.0
  30
 0.0
  40
-4.799999999999999
+3.8
   1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
-Client
-  2
-CLIENT
- 70
-     0
-280
-     0
-  0
-ATTDEF
-  5
-143
-330
-93
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-205.5
- 20
-31.3
- 30
-0.0
- 40
-4.799999999999999
-  1
-
-100
-AcDbAttributeDefinition
-280
-     0
-  3
 Project
+  7
+MAG_TB_BOLD
+ 11
+175.0
+ 21
+8.0
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
   2
 PROJECT
  70
-     0
-280
-     0
+0
+  0
+TEXT
+  5
+183
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+325.0
+ 20
+16.5
+ 30
+0.0
+ 40
+2.8
+  1
+CLIENT
+  7
+MAG_TB_BOLD
+ 11
+325.0
+ 21
+16.5
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+184
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+325.0
+ 20
+8.0
+ 30
+0.0
+ 40
+3.8
+  1
+Client
+  7
+MAG_TB_BOLD
+ 11
+325.0
+ 21
+8.0
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+CLIENT
+ 70
+0
+  0
+LINE
+  5
+185
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+466.0
+ 20
+26.8
+ 30
+0.0
+ 11
+681.0
+ 21
+26.8
+ 31
+0.0
+  0
+LINE
+  5
+186
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+537.6666666666666
+ 20
+0.0
+ 30
+0.0
+ 11
+537.6666666666666
+ 21
+53.6
+ 31
+0.0
+  0
+LINE
+  5
+187
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+609.3333333333334
+ 20
+0.0
+ 30
+0.0
+ 11
+609.3333333333334
+ 21
+53.6
+ 31
+0.0
+  0
+TEXT
+  5
+188
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+473.0
+ 20
+46.6
+ 30
+0.0
+ 40
+2.8
+  1
+DRAWING NO.
+  7
+MAG_TB_BOLD
+ 11
+473.0
+ 21
+46.6
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+189
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+473.0
+ 20
+36.1
+ 30
+0.0
+ 40
+3.8
+  1
+Drawing No
+  7
+MAG_TB_BOLD
+ 11
+473.0
+ 21
+36.1
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+DRAWING_NO
+ 70
+0
+  0
+TEXT
+  5
+18A
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+544.6666666666666
+ 20
+46.6
+ 30
+0.0
+ 40
+2.8
+  1
+REVISION
+  7
+MAG_TB_BOLD
+ 11
+544.6666666666666
+ 21
+46.6
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+18B
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+544.6666666666666
+ 20
+36.1
+ 30
+0.0
+ 40
+3.8
+  1
+Revision
+  7
+MAG_TB_BOLD
+ 11
+544.6666666666666
+ 21
+36.1
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+REVISION
+ 70
+0
+  0
+TEXT
+  5
+18C
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+616.3333333333334
+ 20
+46.6
+ 30
+0.0
+ 40
+2.8
+  1
+SCALE
+  7
+MAG_TB_BOLD
+ 11
+616.3333333333334
+ 21
+46.6
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+18D
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+616.3333333333334
+ 20
+36.1
+ 30
+0.0
+ 40
+3.8
+  1
+Scale
+  7
+MAG_TB_BOLD
+ 11
+616.3333333333334
+ 21
+36.1
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+SCALE
+ 70
+0
+  0
+TEXT
+  5
+18E
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+473.0
+ 20
+19.8
+ 30
+0.0
+ 40
+2.8
+  1
+DATE
+  7
+MAG_TB_BOLD
+ 11
+473.0
+ 21
+19.8
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+18F
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+473.0
+ 20
+9.3
+ 30
+0.0
+ 40
+3.8
+  1
+Date
+  7
+MAG_TB_BOLD
+ 11
+473.0
+ 21
+9.3
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+DATE
+ 70
+0
+  0
+TEXT
+  5
+190
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+544.6666666666666
+ 20
+19.8
+ 30
+0.0
+ 40
+2.8
+  1
+SHEET
+  7
+MAG_TB_BOLD
+ 11
+544.6666666666666
+ 21
+19.8
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+191
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+544.6666666666666
+ 20
+9.3
+ 30
+0.0
+ 40
+3.8
+  1
+Sheet
+  7
+MAG_TB_BOLD
+ 11
+544.6666666666666
+ 21
+9.3
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+SHEET
+ 70
+0
+  0
+TEXT
+  5
+192
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+616.3333333333334
+ 20
+19.8
+ 30
+0.0
+ 40
+2.8
+  1
+STATUS
+  7
+MAG_TB_BOLD
+ 11
+616.3333333333334
+ 21
+19.8
+ 31
+0.0
+100
+AcDbText
+  0
+HATCH
+  5
+193
+330
+169
+100
+AcDbEntity
+  8
+TB_BADGE
+ 62
+7
+420
+866341
+100
+AcDbHatch
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+210
+0.0
+220
+0.0
+230
+1.0
+  2
+SOLID
+ 70
+1
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+4
+ 10
+616.3333333333334
+ 20
+6.800000000000001
+ 10
+668.3333333333334
+ 20
+6.800000000000001
+ 10
+668.3333333333334
+ 20
+14.8
+ 10
+616.3333333333334
+ 20
+14.8
+ 97
+0
+ 75
+1
+ 76
+1
+ 98
+0
+  0
+ATTDEF
+  5
+194
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+16777215
+100
+AcDbText
+ 10
+642.3333333333334
+ 20
+10.8
+ 30
+0.0
+ 40
+3.3
+  1
+Status
+  7
+MAG_TB_BOLD
+ 72
+1
+ 11
+642.3333333333334
+ 21
+10.8
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+STATUS
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+195
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+689.0
+ 20
+40.0
+ 30
+0.0
+ 40
+2.8
+  1
+DRAWN
+  7
+MAG_TB_BOLD
+ 11
+689.0
+ 21
+40.0
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+196
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+721.0
+ 20
+40.0
+ 30
+0.0
+ 40
+3.6
+  1
+Drawn By
+  7
+MAG_TB_BOLD
+ 11
+721.0
+ 21
+40.0
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+DRAWN_BY
+ 70
+0
+  0
+LINE
+  5
+197
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+721.0
+ 20
+37.6
+ 30
+0.0
+ 11
+803.0
+ 21
+37.6
+ 31
+0.0
+  0
+TEXT
+  5
+198
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+689.0
+ 20
+24.5
+ 30
+0.0
+ 40
+2.8
+  1
+CHECKED
+  7
+MAG_TB_BOLD
+ 11
+689.0
+ 21
+24.5
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+199
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+721.0
+ 20
+24.5
+ 30
+0.0
+ 40
+3.6
+  1
+Checked By
+  7
+MAG_TB_BOLD
+ 11
+721.0
+ 21
+24.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+CHECKED_BY
+ 70
+0
+  0
+LINE
+  5
+19A
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+721.0
+ 20
+22.1
+ 30
+0.0
+ 11
+803.0
+ 21
+22.1
+ 31
+0.0
+  0
+TEXT
+  5
+19B
+330
+169
+100
+AcDbEntity
+  8
+TB_TEXT
+420
+7042928
+100
+AcDbText
+ 10
+689.0
+ 20
+9.0
+ 30
+0.0
+ 40
+2.8
+  1
+APPROVED
+  7
+MAG_TB_BOLD
+ 11
+689.0
+ 21
+9.0
+ 31
+0.0
+100
+AcDbText
+  0
+ATTDEF
+  5
+19C
+330
+169
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+721.0
+ 20
+9.0
+ 30
+0.0
+ 40
+3.6
+  1
+Approved By
+  7
+MAG_TB_BOLD
+ 11
+721.0
+ 21
+9.0
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+APPROVED_BY
+ 70
+0
+  0
+LINE
+  5
+19D
+330
+169
+100
+AcDbEntity
+  8
+TB_RULES
+370
+18
+420
+13226958
+100
+AcDbLine
+ 10
+721.0
+ 20
+6.6
+ 30
+0.0
+ 11
+803.0
+ 21
+6.6
+ 31
+0.0
   0
 ENDBLK
   5
-95
+16B
 330
-93
+169
 100
 AcDbEntity
   8
@@ -8085,9 +10659,9 @@ SHEET_BORDER
 100
 AcDbPolyline
  90
-        4
+4
  70
-     1
+1
  43
 0.28
  10
@@ -8119,7 +10693,7 @@ TB_BORDER
 100
 AcDbBlockReference
  66
-     1
+1
   2
 MAGNARAB_LAUNDRY_PROJECTS_TITLEBLOCK_A1
  10
@@ -8131,441 +10705,469 @@ MAGNARAB_LAUNDRY_PROJECTS_TITLEBLOCK_A1
   0
 ATTRIB
   5
-DE
+19E
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-220.5
+190.0
  20
-46.29999999999999
+49.5
  30
 0.0
  40
-4.799999999999999
+6.2
   1
 
-100
-AcDbAttribute
-280
-     0
-  2
-PROJECT
- 70
-     0
-280
-     0
-  0
-ATTRIB
-  5
-DF
-330
-DC
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-437.5
- 20
-46.29999999999999
- 30
+  7
+MAG_TB_BOLD
+ 11
+190.0
+ 21
+49.5
+ 31
 0.0
- 40
-4.799999999999999
-  1
-
 100
 AcDbAttribute
-280
-     0
-  2
-CLIENT
- 70
-     0
-280
-     0
-  0
-ATTRIB
-  5
-E0
-330
-DC
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-582.5
- 20
-46.29999999999999
- 30
-0.0
- 40
-4.799999999999999
-  1
-
-100
-AcDbAttribute
-280
-     0
   2
 DRAWING_TITLE
  70
-     0
-280
-     0
+0
   0
 ATTRIB
   5
-E1
+19F
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-217.5
+190.0
  20
-20.7
+23.0
  30
 0.0
  40
-4.2
+3.8
   1
 
+  7
+MAG_TB_BOLD
+ 11
+190.0
+ 21
+23.0
+ 31
+0.0
 100
 AcDbAttribute
-280
-     0
+  2
+PROJECT
+ 70
+0
+  0
+ATTRIB
+  5
+1A0
+330
+17
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+340.0
+ 20
+23.0
+ 30
+0.0
+ 40
+3.8
+  1
+
+  7
+MAG_TB_BOLD
+ 11
+340.0
+ 21
+23.0
+ 31
+0.0
+100
+AcDbAttribute
+  2
+CLIENT
+ 70
+0
+  0
+ATTRIB
+  5
+1A1
+330
+17
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+488.0
+ 20
+51.1
+ 30
+0.0
+ 40
+3.8
+  1
+
+  7
+MAG_TB_BOLD
+ 11
+488.0
+ 21
+51.1
+ 31
+0.0
+100
+AcDbAttribute
   2
 DRAWING_NO
  70
-     0
-280
-     0
+0
   0
 ATTRIB
   5
-E2
+1A2
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-342.5
+559.6666666666666
  20
-20.7
+51.1
  30
 0.0
  40
-4.2
+3.8
   1
 
+  7
+MAG_TB_BOLD
+ 11
+559.6666666666666
+ 21
+51.1
+ 31
+0.0
 100
 AcDbAttribute
-280
-     0
   2
 REVISION
  70
-     0
-280
-     0
+0
   0
 ATTRIB
   5
-E3
+1A3
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-383.5
+631.3333333333334
  20
-20.7
+51.1
  30
 0.0
  40
-4.2
+3.8
   1
 
+  7
+MAG_TB_BOLD
+ 11
+631.3333333333334
+ 21
+51.1
+ 31
+0.0
 100
 AcDbAttribute
-280
-     0
   2
 SCALE
  70
-     0
-280
-     0
+0
   0
 ATTRIB
   5
-E4
+1A4
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-436.5
+488.0
  20
-20.7
+24.3
  30
 0.0
  40
-4.2
+3.8
   1
 
+  7
+MAG_TB_BOLD
+ 11
+488.0
+ 21
+24.3
+ 31
+0.0
 100
 AcDbAttribute
-280
-     0
   2
 DATE
  70
-     0
-280
-     0
+0
   0
 ATTRIB
   5
-E5
+1A5
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+866341
 100
 AcDbText
  10
-490.5
+559.6666666666666
  20
-20.7
+24.3
  30
 0.0
  40
-4.2
+3.8
   1
 
-100
-AcDbAttribute
-280
-     0
-  2
-DRAWN_BY
- 70
-     0
-280
-     0
-  0
-ATTRIB
-  5
-E6
-330
-DC
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-555.4999999999999
- 20
-20.7
- 30
+  7
+MAG_TB_BOLD
+ 11
+559.6666666666666
+ 21
+24.3
+ 31
 0.0
- 40
-4.2
-  1
-
 100
 AcDbAttribute
-280
-     0
-  2
-CHECKED_BY
- 70
-     0
-280
-     0
-  0
-ATTRIB
-  5
-E7
-330
-DC
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-627.5
- 20
-20.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttribute
-280
-     0
-  2
-APPROVED_BY
- 70
-     0
-280
-     0
-  0
-ATTRIB
-  5
-E8
-330
-DC
-100
-AcDbEntity
-  8
-TB_VALUES
- 62
-   250
-420
-  2372396
-100
-AcDbText
- 10
-703.5
- 20
-20.7
- 30
-0.0
- 40
-4.2
-  1
-
-100
-AcDbAttribute
-280
-     0
   2
 SHEET
  70
-     0
-280
-     0
+0
   0
 ATTRIB
   5
-E9
+1A6
 330
-DC
+17
 100
 AcDbEntity
   8
 TB_VALUES
- 62
-   250
 420
-  2372396
+16777215
 100
 AcDbText
  10
-764.5
+657.3333333333334
  20
-20.7
+25.8
  30
 0.0
  40
-4.2
+3.3
   1
 
+  7
+MAG_TB_BOLD
+ 72
+1
+ 11
+657.3333333333334
+ 21
+25.8
+ 31
+0.0
 100
 AcDbAttribute
-280
-     0
   2
 STATUS
  70
-     0
-280
-     0
+0
+ 74
+2
+  0
+ATTRIB
+  5
+1A7
+330
+17
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+736.0
+ 20
+55.0
+ 30
+0.0
+ 40
+3.6
+  1
+
+  7
+MAG_TB_BOLD
+ 11
+736.0
+ 21
+55.0
+ 31
+0.0
+100
+AcDbAttribute
+  2
+DRAWN_BY
+ 70
+0
+  0
+ATTRIB
+  5
+1A8
+330
+17
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+736.0
+ 20
+39.5
+ 30
+0.0
+ 40
+3.6
+  1
+
+  7
+MAG_TB_BOLD
+ 11
+736.0
+ 21
+39.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+CHECKED_BY
+ 70
+0
+  0
+ATTRIB
+  5
+1A9
+330
+17
+100
+AcDbEntity
+  8
+TB_VALUES
+420
+866341
+100
+AcDbText
+ 10
+736.0
+ 20
+24.0
+ 30
+0.0
+ 40
+3.6
+  1
+
+  7
+MAG_TB_BOLD
+ 11
+736.0
+ 21
+24.0
+ 31
+0.0
+100
+AcDbAttribute
+  2
+APPROVED_BY
+ 70
+0
   0
 SEQEND
   5
 DD
 330
-DC
+17
 100
 AcDbEntity
   8
@@ -8585,7 +11187,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 ACAD_CIP_PREVIOUS_PRODUCT_INFO
 350
@@ -8655,22 +11257,6 @@ EZDXF_META
 350
 2D
   0
-DICTIONARY
-  5
-144
-330
-93
-100
-AcDbDictionary
-280
-     1
-281
-     1
-  3
-ACAD_SORTENTS
-360
-145
-  0
 XRECORD
   5
 108
@@ -8685,7 +11271,7 @@ A
 100
 AcDbXrecord
 280
-     1
+1
 300
 
 300
@@ -8701,7 +11287,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   0
 DICTIONARY
   5
@@ -8717,7 +11303,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Metric50
 350
@@ -8731,7 +11317,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   0
 DICTIONARY
   5
@@ -8741,7 +11327,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Layout1
 350
@@ -8759,7 +11345,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 ByBlock
 350
@@ -8781,7 +11367,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Standard
 350
@@ -8795,7 +11381,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Standard
 350
@@ -8809,7 +11395,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   0
 ACDBDICTIONARYWDFLT
   5
@@ -8819,7 +11405,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Normal
 350
@@ -8837,7 +11423,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 A0
 350
@@ -8921,7 +11507,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Metric50
 350
@@ -8935,7 +11521,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 Standard
 350
@@ -8949,7 +11535,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 2dWireframe
 350
@@ -9065,9 +11651,9 @@ A
 100
 AcDbXrecord
 280
-     1
+1
  90
-        1
+1
 330
 F1
   0
@@ -9085,7 +11671,7 @@ A
 100
 AcDbDictionary
 281
-     1
+1
   3
 CANNOSCALE
 350
@@ -9115,9 +11701,9 @@ A
 100
 AcDbDictionary
 280
-     1
+1
 281
-     1
+1
   3
 CREATED_BY_EZDXF
 360
@@ -9126,22 +11712,6 @@ CREATED_BY_EZDXF
 WRITTEN_BY_EZDXF
 360
 ED
-  0
-SORTENTSTABLE
-  5
-145
-102
-{ACAD_REACTORS
-330
-144
-102
-}
-330
-144
-100
-AcDbSortentsTable
-330
-93
   0
 ACDBDETAILVIEWSTYLE
   5
@@ -9163,31 +11733,31 @@ ACDBDETAILVIEWSTYLE
 100
 AcDbModelDocViewStyle
  70
-     0
+0
   3
 Metric50
 290
-     0
+0
 100
 AcDbDetailViewStyle
  70
-     0
+0
  71
-     0
+0
  90
-        3
+3
  71
-     1
+1
 340
 29
  62
-   256
+256
  40
 5.0
 340
 0
  62
-   256
+256
  40
 5.0
 300
@@ -9195,47 +11765,47 @@ AcDbDetailViewStyle
  40
 0.0
 280
-     1
+1
  71
-     2
+2
 340
 26
  90
-       25
+25
  62
-   256
+256
  71
-     3
+3
 340
 29
  62
-   256
+256
  40
 5.0
  90
-        0
+0
  40
 15.0
  90
-        1
+1
 300
 %<\AcVar ViewDetailId>% (%<\AcVar ViewScale \f "%sn">%)
  71
-     4
+4
 340
 26
  90
-       25
+25
  62
-   256
+256
 340
 26
  90
-       25
+25
  62
-   256
+256
 280
-     0
+0
   0
 LAYOUT
   5
@@ -9281,25 +11851,25 @@ A3
 143
 1.0
  70
-     0
+0
  72
-     1
+1
  73
-     0
+0
  74
-     5
+5
   7
 
  75
-    16
+16
+ 76
+0
+ 77
+2
+ 78
+300
 147
 1.0
- 76
-     0
- 77
-     2
- 78
-   300
 148
 0.0
 149
@@ -9309,9 +11879,9 @@ AcDbLayout
   1
 Layout1
  70
-     1
+1
  71
-     1
+1
  10
 0.0
  20
@@ -9327,17 +11897,17 @@ Layout1
  32
 0.0
  14
-1.000000000000000E+20
+1e+20
  24
-1.000000000000000E+20
+1e+20
  34
-1.000000000000000E+20
+1e+20
  15
--1.000000000000000E+20
+-1e+20
  25
--1.000000000000000E+20
+-1e+20
  35
--1.000000000000000E+20
+-1e+20
 146
 0.0
  13
@@ -9359,7 +11929,7 @@ Layout1
  37
 0.0
  76
-     0
+0
 330
 1B
   0
@@ -9407,25 +11977,25 @@ A3
 143
 1.0
  70
-  1024
+1024
  72
-     1
+1
  73
-     0
+0
  74
-     5
+5
   7
 
  75
-    16
+16
+ 76
+0
+ 77
+2
+ 78
+300
 147
 1.0
- 76
-     0
- 77
-     2
- 78
-   300
 148
 0.0
 149
@@ -9435,9 +12005,9 @@ AcDbLayout
   1
 Model
  70
-     1
+1
  71
-     0
+0
  10
 0.0
  20
@@ -9453,17 +12023,17 @@ Model
  32
 0.0
  14
-1.000000000000000E+20
+1e+20
  24
-1.000000000000000E+20
+1e+20
  34
-1.000000000000000E+20
+1e+20
  15
--1.000000000000000E+20
+-1e+20
  25
--1.000000000000000E+20
+-1e+20
  35
--1.000000000000000E+20
+-1e+20
 146
 0.0
  13
@@ -9485,7 +12055,7 @@ Model
  37
 0.0
  76
-     1
+1
 330
 17
   0
@@ -9504,26 +12074,114 @@ E
 AcDbMaterial
   1
 ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
  71
-     1
+1
+ 41
+1.0
  91
 -1023410177
+ 42
+1.0
+ 72
+1
+  3
+
  73
-     1
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
  78
-     1
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
 172
-     1
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
 176
-     1
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
 270
-     1
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
 273
-     1
+1
+  9
+
 274
-     1
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
  94
-       63
+63
   0
 MATERIAL
   5
@@ -9540,26 +12198,114 @@ E
 AcDbMaterial
   1
 ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
  71
-     1
+1
+ 41
+1.0
  91
 -1023410177
+ 42
+1.0
+ 72
+1
+  3
+
  73
-     1
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
  78
-     1
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
 172
-     1
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
 176
-     1
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
 270
-     1
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
 273
-     1
+1
+  9
+
 274
-     1
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
  94
-       63
+63
   0
 MATERIAL
   5
@@ -9576,26 +12322,114 @@ E
 AcDbMaterial
   1
 Global
+  2
+
+ 70
+0
+ 40
+1.0
  71
-     1
+1
+ 41
+1.0
  91
 -1023410177
+ 42
+1.0
+ 72
+1
+  3
+
  73
-     1
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
  78
-     1
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
 172
-     1
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
 176
-     1
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
 270
-     1
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
 273
-     1
+1
+  9
+
 274
-     1
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
  94
-       63
+63
   0
 MLEADERSTYLE
   5
@@ -9611,31 +12445,31 @@ F
 100
 AcDbMLeaderStyle
 179
-     2
+2
 170
-     2
+2
 171
-     1
+1
 172
-     0
+0
  90
-        2
+2
  40
 0.0
  41
 0.0
 173
-     1
+1
  91
 -1056964608
  92
-       -2
+-2
 290
-     1
+1
  42
 2.0
 291
-     1
+1
  43
 8.0
   3
@@ -9647,23 +12481,25 @@ Standard
 342
 29
 174
-     1
-178
-     1
+1
 175
-     1
+1
 176
-     0
+0
+178
+1
  93
 -1056964608
  45
 4.0
 292
-     0
+0
 297
-     0
+0
  46
 4.0
+293
+1
  94
 -1056964608
  47
@@ -9672,30 +12508,28 @@ Standard
 1.0
 140
 1.0
-293
-     1
+294
+1
 141
 0.0
-294
-     1
 177
-     0
+0
 142
 1.0
 295
-     0
+0
 296
-     0
+0
 143
 3.75
 271
-     0
+0
 272
-     9
+9
 273
-     9
+9
 298
-     1
+1
   0
 MLINESTYLE
   5
@@ -9713,27 +12547,27 @@ AcDbMlineStyle
   2
 STANDARD
  70
-     0
+0
   3
 
  62
-   256
+256
  51
 90.0
  52
 90.0
  71
-     2
+2
  49
 0.5
  62
-   256
+256
   6
 BYLAYER
  49
 -0.5
  62
-   256
+256
   6
 BYLAYER
   0
@@ -9757,7 +12591,7 @@ F2
 100
 AcDbScale
  70
-     0
+0
 300
 1:1
 140
@@ -9765,7 +12599,7 @@ AcDbScale
 141
 1.0
 290
-     1
+1
   0
 SCALE
   5
@@ -9781,7 +12615,7 @@ F3
 100
 AcDbScale
  70
-     0
+0
 300
 1:2
 140
@@ -9789,7 +12623,7 @@ AcDbScale
 141
 2.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9805,7 +12639,7 @@ F4
 100
 AcDbScale
  70
-     0
+0
 300
 1:4
 140
@@ -9813,7 +12647,7 @@ AcDbScale
 141
 4.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9829,7 +12663,7 @@ F5
 100
 AcDbScale
  70
-     0
+0
 300
 1:5
 140
@@ -9837,7 +12671,7 @@ AcDbScale
 141
 5.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9853,7 +12687,7 @@ F6
 100
 AcDbScale
  70
-     0
+0
 300
 1:8
 140
@@ -9861,7 +12695,7 @@ AcDbScale
 141
 8.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9877,7 +12711,7 @@ F7
 100
 AcDbScale
  70
-     0
+0
 300
 1:10
 140
@@ -9885,7 +12719,7 @@ AcDbScale
 141
 10.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9901,7 +12735,7 @@ F8
 100
 AcDbScale
  70
-     0
+0
 300
 1:16
 140
@@ -9909,7 +12743,7 @@ AcDbScale
 141
 16.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9925,7 +12759,7 @@ F9
 100
 AcDbScale
  70
-     0
+0
 300
 1:20
 140
@@ -9933,7 +12767,7 @@ AcDbScale
 141
 20.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9949,7 +12783,7 @@ FA
 100
 AcDbScale
  70
-     0
+0
 300
 1:30
 140
@@ -9957,7 +12791,7 @@ AcDbScale
 141
 30.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9973,7 +12807,7 @@ FB
 100
 AcDbScale
  70
-     0
+0
 300
 1:40
 140
@@ -9981,7 +12815,7 @@ AcDbScale
 141
 40.0
 290
-     0
+0
   0
 SCALE
   5
@@ -9997,7 +12831,7 @@ FC
 100
 AcDbScale
  70
-     0
+0
 300
 1:50
 140
@@ -10005,7 +12839,7 @@ AcDbScale
 141
 50.0
 290
-     0
+0
   0
 SCALE
   5
@@ -10021,7 +12855,7 @@ FD
 100
 AcDbScale
  70
-     0
+0
 300
 1:100
 140
@@ -10029,7 +12863,7 @@ AcDbScale
 141
 100.0
 290
-     0
+0
   0
 SCALE
   5
@@ -10045,7 +12879,7 @@ FE
 100
 AcDbScale
  70
-     0
+0
 300
 2:1
 140
@@ -10053,7 +12887,7 @@ AcDbScale
 141
 1.0
 290
-     0
+0
   0
 SCALE
   5
@@ -10069,7 +12903,7 @@ FF
 100
 AcDbScale
  70
-     0
+0
 300
 4:1
 140
@@ -10077,7 +12911,7 @@ AcDbScale
 141
 1.0
 290
-     0
+0
   0
 SCALE
   5
@@ -10093,7 +12927,7 @@ SCALE
 100
 AcDbScale
  70
-     0
+0
 300
 8:1
 140
@@ -10101,7 +12935,7 @@ AcDbScale
 141
 1.0
 290
-     0
+0
   0
 SCALE
   5
@@ -10117,7 +12951,7 @@ SCALE
 100
 AcDbScale
  70
-     0
+0
 300
 10:1
 140
@@ -10125,7 +12959,7 @@ AcDbScale
 141
 1.0
 290
-     0
+0
   0
 SCALE
   5
@@ -10141,7 +12975,7 @@ SCALE
 100
 AcDbScale
  70
-     0
+0
 300
 100:1
 140
@@ -10149,7 +12983,7 @@ AcDbScale
 141
 1.0
 290
-     0
+0
   0
 ACDBSECTIONVIEWSTYLE
   5
@@ -10171,25 +13005,25 @@ ACDBSECTIONVIEWSTYLE
 100
 AcDbModelDocViewStyle
  70
-     0
+0
   3
 Metric50
 290
-     0
+0
 100
 AcDbSectionViewStyle
  70
-     0
+0
  71
-     0
+0
  90
-      102
+102
  71
-     1
+1
 340
 29
  62
-   256
+256
  40
 5.0
 340
@@ -10197,7 +13031,7 @@ AcDbSectionViewStyle
 340
 0
  62
-   256
+256
  40
 5.0
 300
@@ -10205,25 +13039,25 @@ I, O, Q, S, X, Z
  40
 10.0
  90
-        0
+0
  40
 2.5
  90
-        0
+0
  71
-     2
+2
 340
 26
  90
-       25
+25
  62
-   256
+256
 340
 26
  90
-       50
+50
  62
-   256
+256
  40
 5.0
  40
@@ -10231,39 +13065,39 @@ I, O, Q, S, X, Z
  40
 5.0
  71
-     3
+3
 340
 29
  62
-   256
+256
  40
 5.0
  90
-        0
+0
  40
 15.0
  90
-        1
+1
 300
 %<\AcVar ViewSectionStartId>%-%<\AcVar ViewSectionEndId>% (%<\AcVar ViewScale \f "%sn">%)
  71
-     4
+4
  62
-   256
+256
  62
-   257
+257
 300
 ANSI31
  40
 1.0
  90
-        0
+0
 290
-     0
+0
 290
-     0
+0
  90
-        6
+6
  40
 0.0
  40
@@ -10297,183 +13131,183 @@ F1
 100
 AcDbTableStyle
 280
-     0
+0
   3
 Standard
  70
-     0
+0
  71
-     0
+0
  40
 1.5
  41
 1.5
 280
-     0
+0
 281
-     0
+0
   7
 Standard
 140
 4.5
 170
-     2
+2
  62
-     0
+0
  63
-     7
+7
 283
-     0
+0
  90
-      512
+512
  91
-        0
+0
   1
 
 274
-    -2
+-2
 284
-     1
+1
  64
-     0
+0
 275
-    -2
+-2
 285
-     1
+1
  65
-     0
+0
 276
-    -2
+-2
 286
-     1
+1
  66
-     0
+0
 277
-    -2
+-2
 287
-     1
+1
  67
-     0
+0
 278
-    -2
+-2
 288
-     1
+1
  68
-     0
+0
 279
-    -2
+-2
 289
-     1
+1
  69
-     0
+0
   7
 Standard
 140
 6.0
 170
-     5
+5
  62
-     0
+0
  63
-     7
+7
 283
-     0
+0
  90
-      512
+512
  91
-        0
+0
   1
 
 274
-    -2
+-2
 284
-     1
+1
  64
-     0
+0
 275
-    -2
+-2
 285
-     1
+1
  65
-     0
+0
 276
-    -2
+-2
 286
-     1
+1
  66
-     0
+0
 277
-    -2
+-2
 287
-     1
+1
  67
-     0
+0
 278
-    -2
+-2
 288
-     1
+1
  68
-     0
+0
 279
-    -2
+-2
 289
-     1
+1
  69
-     0
+0
   7
 Standard
 140
 4.5
 170
-     5
+5
  62
-     0
+0
  63
-     7
+7
 283
-     0
+0
  90
-      512
+512
  91
-        0
+0
   1
 
 274
-    -2
+-2
 284
-     1
+1
  64
-     0
+0
 275
-    -2
+-2
 285
-     1
+1
  65
-     0
+0
 276
-    -2
+-2
 286
-     1
+1
  66
-     0
+0
 277
-    -2
+-2
 287
-     1
+1
  67
-     0
+0
 278
-    -2
+-2
 288
-     1
+1
  68
-     0
+0
 279
-    -2
+-2
 289
-     1
+1
  69
-     0
+0
   0
 VISUALSTYLE
   5
@@ -10491,255 +13325,255 @@ AcDbVisualStyle
   2
 2dWireframe
  70
-     4
+4
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -10757,255 +13591,255 @@ AcDbVisualStyle
   2
 Basic
  70
-     7
+7
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -11023,255 +13857,255 @@ AcDbVisualStyle
   2
 Brighten
  70
-    12
+12
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -11289,255 +14123,255 @@ AcDbVisualStyle
   2
 ColorChange
  70
-    16
+16
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -11555,255 +14389,255 @@ AcDbVisualStyle
   2
 Conceptual
  70
-     9
+9
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -11821,255 +14655,255 @@ AcDbVisualStyle
   2
 Dim
  70
-    11
+11
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -12087,255 +14921,255 @@ AcDbVisualStyle
   2
 EdgeColorOff
  70
-    22
+22
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -12353,255 +15187,255 @@ AcDbVisualStyle
   2
 Facepattern
  70
-    15
+15
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -12619,255 +15453,255 @@ AcDbVisualStyle
   2
 Flat
  70
-     0
+0
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -12885,255 +15719,255 @@ AcDbVisualStyle
   2
 FlatWithEdges
  70
-     1
+1
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -13151,255 +15985,255 @@ AcDbVisualStyle
   2
 Gouraud
  70
-     2
+2
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -13417,255 +16251,255 @@ AcDbVisualStyle
   2
 GouraudWithEdges
  70
-     3
+3
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -13683,255 +16517,255 @@ AcDbVisualStyle
   2
 Hidden
  70
-     6
+6
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -13949,255 +16783,255 @@ AcDbVisualStyle
   2
 JitterOff
  70
-    20
+20
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -14215,255 +17049,255 @@ AcDbVisualStyle
   2
 Linepattern
  70
-    14
+14
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -14481,255 +17315,255 @@ AcDbVisualStyle
   2
 Modeling
  70
-    10
+10
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -14747,255 +17581,255 @@ AcDbVisualStyle
   2
 OverhangOff
  70
-    21
+21
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -15013,255 +17847,255 @@ AcDbVisualStyle
   2
 Realistic
  70
-     8
+8
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -15279,255 +18113,255 @@ AcDbVisualStyle
   2
 Shaded
  70
-    27
+27
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -15545,255 +18379,255 @@ AcDbVisualStyle
   2
 Shaded with edges
  70
-    26
+26
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -15811,255 +18645,255 @@ AcDbVisualStyle
   2
 Shades of Gray
  70
-    23
+23
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -16077,255 +18911,255 @@ AcDbVisualStyle
   2
 Sketchy
  70
-    24
+24
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -16343,255 +19177,255 @@ AcDbVisualStyle
   2
 Thicken
  70
-    13
+13
 177
-     3
+3
 291
-     1
+1
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -16609,255 +19443,255 @@ AcDbVisualStyle
   2
 Wireframe
  70
-     5
+5
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  40
 0.6
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 VISUALSTYLE
   5
@@ -16875,255 +19709,255 @@ AcDbVisualStyle
   2
 X-Ray
  70
-    25
+25
 177
-     3
+3
 291
-     0
+0
  70
-    58
+58
  90
-        2
+2
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  40
 0.5
 176
-     1
+1
  40
 30.0
 176
-     1
+1
  62
-     7
+7
 420
- 16777215
+16777215
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        4
+4
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  62
-   257
+257
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        8
+8
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  90
-        6
+6
 176
-     1
+1
  90
-        2
+2
 176
-     1
+1
  62
-     7
+7
 176
-     1
+1
  90
-        5
+5
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-        1
+1
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     1
+1
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  40
 0.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  90
-        0
+0
 176
-     1
+1
  62
-    18
+18
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-        3
+3
 176
-     1
+1
  62
-     5
+5
 420
-      255
+255
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  90
-       50
+50
 176
-     1
+1
  62
-   256
+256
 176
-     0
+0
  40
 1.0
 176
-     0
+0
  90
-        2
+2
 176
-     1
+1
   1
 strokes_ogs.tif
 176
-     1
+1
 290
-     0
+0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
  40
 1.0
 176
-     1
+1
 1001
 ACAD
 1000
 AcDbSavedByObjectVersion
 1070
-     0
+0
   0
 DICTIONARYVAR
   5
@@ -17139,7 +19973,7 @@ DICTIONARYVAR
 100
 DictionaryVariables
 280
-     0
+0
   1
 1:1
   0
@@ -17157,7 +19991,7 @@ DICTIONARYVAR
 100
 DictionaryVariables
 280
-     0
+0
   1
 STANDARD
   0
@@ -17175,7 +20009,7 @@ DICTIONARYVAR
 100
 DictionaryVariables
 280
-     0
+0
   1
 STANDARD
   0
@@ -17193,7 +20027,7 @@ DICTIONARYVAR
 100
 DictionaryVariables
 280
-     0
+0
   1
 Metric50
   0
@@ -17211,7 +20045,7 @@ DICTIONARYVAR
 100
 DictionaryVariables
 280
-     0
+0
   1
 Metric50
   0
@@ -17223,7 +20057,7 @@ DICTIONARYVAR
 100
 DictionaryVariables
 280
-     0
+0
   1
 1.4.4 @ 2026-11-06T01:58:38.637999+00:00
   0
@@ -17235,9 +20069,9 @@ ED
 100
 DictionaryVariables
 280
-     0
+0
   1
-1.4.4 @ 2026-11-06T01:58:38.643841+00:00
+1.4.5 @ 2026-12-10T13:30:22.534714+00:00
   0
 DICTIONARY
   5
@@ -17247,9 +20081,9 @@ DICTIONARY
 100
 AcDbDictionary
 280
-     1
+1
 281
-     1
+1
   3
 ACAD_XREC_ROUNDTRIP
 360
@@ -17263,9 +20097,9 @@ DICTIONARY
 100
 AcDbDictionary
 280
-     1
+1
 281
-     1
+1
   3
 ACAD_XREC_ROUNDTRIP
 360
@@ -17279,9 +20113,9 @@ F1
 100
 AcDbDictionary
 280
-     1
+1
 281
-     1
+1
   3
 ACAD_ROUNDTRIP_2008_TABLESTYLE_CELLSTYLEMAP
 360
@@ -17301,7 +20135,7 @@ XRECORD
 100
 AcDbXrecord
 280
-     1
+1
 102
 DISPLAYNAME
   1
@@ -17309,7 +20143,7 @@ Metric50
 102
 FLAGS
  90
-        0
+0
   0
 XRECORD
   5
@@ -17325,7 +20159,7 @@ XRECORD
 100
 AcDbXrecord
 280
-     1
+1
 102
 DISPLAYNAME
   1
@@ -17333,7 +20167,7 @@ Metric50
 102
 FLAGS
  90
-        0
+0
   0
 CELLSTYLEMAP
   5
@@ -17349,35 +20183,35 @@ CELLSTYLEMAP
 100
 AcDbCellStyleMap
  90
-        3
+3
 300
 CELLSTYLE
   1
 TABLEFORMAT_BEGIN
  90
-        5
+5
 170
-     1
+1
  91
-        0
+0
  92
-    32768
+32768
  62
-   257
+257
  93
-        1
+1
 300
 CONTENTFORMAT
   1
 CONTENTFORMAT_BEGIN
  90
-        0
+0
  91
-        0
+0
  92
-      512
+512
  93
-        0
+0
 300
 
  40
@@ -17385,9 +20219,9 @@ CONTENTFORMAT_BEGIN
 140
 1.0
  94
-        5
+5
  62
-     0
+0
 340
 29
 144
@@ -17395,7 +20229,7 @@ CONTENTFORMAT_BEGIN
 309
 CONTENTFORMAT_END
 171
-     1
+1
 301
 MARGIN
   1
@@ -17415,135 +20249,135 @@ CELLMARGIN_BEGIN
 309
 CELLMARGIN_END
  94
-        6
+6
  95
-        1
+1
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        2
+2
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        4
+4
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        8
+8
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-       16
+16
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-       32
+32
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
@@ -17553,9 +20387,9 @@ TABLEFORMAT_END
   1
 CELLSTYLE_BEGIN
  90
-        1
+1
  91
-        1
+1
 300
 _TITLE
 309
@@ -17565,29 +20399,29 @@ CELLSTYLE
   1
 TABLEFORMAT_BEGIN
  90
-        5
+5
 170
-     1
+1
  91
-        0
+0
  92
-        0
+0
  62
-   257
+257
  93
-        1
+1
 300
 CONTENTFORMAT
   1
 CONTENTFORMAT_BEGIN
  90
-        0
+0
  91
-        0
+0
  92
-      512
+512
  93
-        0
+0
 300
 
  40
@@ -17595,9 +20429,9 @@ CONTENTFORMAT_BEGIN
 140
 1.0
  94
-        5
+5
  62
-     0
+0
 340
 29
 144
@@ -17605,7 +20439,7 @@ CONTENTFORMAT_BEGIN
 309
 CONTENTFORMAT_END
 171
-     1
+1
 301
 MARGIN
   1
@@ -17625,135 +20459,135 @@ CELLMARGIN_BEGIN
 309
 CELLMARGIN_END
  94
-        6
+6
  95
-        1
+1
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        2
+2
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        4
+4
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        8
+8
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-       16
+16
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-       32
+32
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
@@ -17763,9 +20597,9 @@ TABLEFORMAT_END
   1
 CELLSTYLE_BEGIN
  90
-        2
+2
  91
-        1
+1
 300
 _HEADER
 309
@@ -17775,29 +20609,29 @@ CELLSTYLE
   1
 TABLEFORMAT_BEGIN
  90
-        5
+5
 170
-     1
+1
  91
-        0
+0
  92
-        0
+0
  62
-   257
+257
  93
-        1
+1
 300
 CONTENTFORMAT
   1
 CONTENTFORMAT_BEGIN
  90
-        0
+0
  91
-        0
+0
  92
-      512
+512
  93
-        0
+0
 300
 
  40
@@ -17805,9 +20639,9 @@ CONTENTFORMAT_BEGIN
 140
 1.0
  94
-        2
+2
  62
-     0
+0
 340
 29
 144
@@ -17815,7 +20649,7 @@ CONTENTFORMAT_BEGIN
 309
 CONTENTFORMAT_END
 171
-     1
+1
 301
 MARGIN
   1
@@ -17835,135 +20669,135 @@ CELLMARGIN_BEGIN
 309
 CELLMARGIN_END
  94
-        6
+6
  95
-        1
+1
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        2
+2
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        4
+4
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-        8
+8
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-       16
+16
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
 GRIDFORMAT_END
  95
-       32
+32
 302
 GRIDFORMAT
   1
 GRIDFORMAT_BEGIN
  90
-        0
+0
  91
-        1
+1
  62
-     0
+0
  92
-       -2
+-2
 340
 0
  93
-        0
+0
  40
 1.125
 309
@@ -17973,9 +20807,9 @@ TABLEFORMAT_END
   1
 CELLSTYLE_BEGIN
  90
-        3
+3
  91
-        2
+2
 300
 _DATA
 309
